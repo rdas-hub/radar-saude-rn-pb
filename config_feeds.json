@@ -18,25 +18,29 @@
     {
       "nome": "Google Alertas 1 — Mercado Privado, Operadoras e Hospitais (RN e PB)",
       "categoria": "saude_suplementar",
-      "url": "COLAR_AQUI_RSS_GOOGLE_ALERTAS_1",
+      "url": "(site:tribunadonorte.com.br OR site:blogdobg.com.br OR site:agorarn.com.br OR site:novonoticias.com.br OR site:jornaldaparaiba.com.br OR site:clickpb.com.br OR site:maispb.com.br OR site:polemicaparaiba.com.br OR site:wscom.com.br) ("Unimed" OR "Hapvida" OR "Humana Saúde" OR "Rede D'Or" OR "Nossa Senhora das Neves" OR "Hospital Rio Grande" OR "Liga Contra o Câncer" OR "Napoleão Laureano" OR "Hospital São Lucas" OR "Hospital do Coração" OR "Memorial São Francisco" OR "plano de saúde" OR "saúde suplementar" OR "ANS")
+",
       "filtrar_por_palavras_chave": false
     },
     {
       "nome": "Google Alertas 2 — Gestão Pública, SUS e Alta Complexidade (RN e PB)",
       "categoria": "gestao_publica",
-      "url": "COLAR_AQUI_RSS_GOOGLE_ALERTAS_2",
+      "url": "(site:tribunadonorte.com.br OR site:blogdobg.com.br OR site:saibamais.jor.br OR site:blogdobarreto.com.br OR site:jornaldaparaiba.com.br OR site:clickpb.com.br OR site:parlamentopb.com.br OR site:fonte83.com.br) ("Sesap" OR "SES-PB" OR "alta complexidade" OR "oncologia" OR "hematologia" OR "hemoterapia" OR "transplante" OR "regulação" OR "leitos" OR "UNACON" OR "CACON" OR "tabela SUS" OR "contratualização" OR "Secretaria de Saúde")
+",
       "filtrar_por_palavras_chave": false
     },
     {
       "nome": "Google Alertas 3 — Entidades Médicas, Honorários e Mercado (RN e PB)",
       "categoria": "entidades_medicas",
-      "url": "COLAR_AQUI_RSS_GOOGLE_ALERTAS_3",
+      "url": "(site:tribunadonorte.com.br OR site:blogdobg.com.br OR site:heitorgregorio.com.br OR site:blogdorobsonpires.com.br OR site:clickpb.com.br OR site:maispb.com.br OR site:pbagora.com.br OR site:blogdogordinho.com.br) ("Sinmed" OR "Simed" OR "CRM-RN" OR "CRM-PB" OR "Sindhosrn" OR "Sindhospi" OR "honorários médicos" OR "cooperativa médica" OR "clínica" OR "centro médico" OR "mercado de saúde" OR "investimento em saúde")
+",
       "filtrar_por_palavras_chave": false
     },
     {
       "nome": "Google Alertas 4 — Diários Oficiais (DOE-RN e DOE-PB)",
       "categoria": "diarios_oficiais",
-      "url": "COLAR_AQUI_RSS_GOOGLE_ALERTAS_4",
+      "url": "(site:diariooficial.rn.gov.br OR site:auniao.pb.gov.br) ("oncologia" OR "hematologia" OR "hemoterapia" OR "transplante" OR "alto custo" OR "credenciamento" OR "Sesap" OR "SES-PB" OR "hospital")
+",
       "filtrar_por_palavras_chave": false
     }
   ],
