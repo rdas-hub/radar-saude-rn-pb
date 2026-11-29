@@ -16,31 +16,33 @@
   },
   "feeds_google_alertas": [
     {
-      "nome": "Google Alertas 1 — Mercado Privado, Operadoras e Hospitais (RN e PB)",
-      "categoria": "saude_suplementar",
-      "url": "(site:tribunadonorte.com.br OR site:blogdobg.com.br OR site:agorarn.com.br OR site:novonoticias.com.br OR site:jornaldaparaiba.com.br OR site:clickpb.com.br OR site:maispb.com.br OR site:polemicaparaiba.com.br OR site:wscom.com.br) ("Unimed" OR "Hapvida" OR "Humana Saúde" OR "Rede D'Or" OR "Nossa Senhora das Neves" OR "Hospital Rio Grande" OR "Liga Contra o Câncer" OR "Napoleão Laureano" OR "Hospital São Lucas" OR "Hospital do Coração" OR "Memorial São Francisco" OR "plano de saúde" OR "saúde suplementar" OR "ANS")
-",
+      "nome": "Google News — Saúde Privada e Hospitais RN",
+      "categoria": "saude_privada_rn",
+      "url": "https://news.google.com/rss/search?q=%28%22Rio+Grande+do+Norte%22+OR+Natal%29+%28Unimed+OR+Hapvida+OR+%22Humana+Sa%C3%BAde%22+OR+%22Hospital+Rio+Grande%22+OR+%22Liga+Contra+o+C%C3%A2ncer%22+OR+%22Hospital+S%C3%A3o+Lucas%22%29+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "filtrar_por_palavras_chave": false
     },
     {
-      "nome": "Google Alertas 2 — Gestão Pública, SUS e Alta Complexidade (RN e PB)",
+      "nome": "Google News — Saúde Privada e Hospitais PB",
+      "categoria": "saude_privada_pb",
+      "url": "https://news.google.com/rss/search?q=%28Para%C3%ADba+OR+%22Jo%C3%A3o+Pessoa%22%29+%28Unimed+OR+Hapvida+OR+%22Rede+D%27Or%22+OR+%22Napole%C3%A3o+Laureano%22+OR+%22Nossa+Senhora+das+Neves%22+OR+%22plano+de+sa%C3%BAde%22%29+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "filtrar_por_palavras_chave": false
+    },
+    {
+      "nome": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
       "categoria": "gestao_publica",
-      "url": "(site:tribunadonorte.com.br OR site:blogdobg.com.br OR site:saibamais.jor.br OR site:blogdobarreto.com.br OR site:jornaldaparaiba.com.br OR site:clickpb.com.br OR site:parlamentopb.com.br OR site:fonte83.com.br) ("Sesap" OR "SES-PB" OR "alta complexidade" OR "oncologia" OR "hematologia" OR "hemoterapia" OR "transplante" OR "regulação" OR "leitos" OR "UNACON" OR "CACON" OR "tabela SUS" OR "contratualização" OR "Secretaria de Saúde")
-",
+      "url": "https://news.google.com/rss/search?q=%28%22Rio+Grande+do+Norte%22+OR+Para%C3%ADba%29+%28Sesap+OR+%22SES-PB%22+OR+oncologia+OR+hematologia+OR+hemoterapia+OR+transplante+OR+%22alta+complexidade%22%29+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "filtrar_por_palavras_chave": false
     },
     {
-      "nome": "Google Alertas 3 — Entidades Médicas, Honorários e Mercado (RN e PB)",
+      "nome": "Google News — Entidades Médicas e Mercado (RN e PB)",
       "categoria": "entidades_medicas",
-      "url": "(site:tribunadonorte.com.br OR site:blogdobg.com.br OR site:heitorgregorio.com.br OR site:blogdorobsonpires.com.br OR site:clickpb.com.br OR site:maispb.com.br OR site:pbagora.com.br OR site:blogdogordinho.com.br) ("Sinmed" OR "Simed" OR "CRM-RN" OR "CRM-PB" OR "Sindhosrn" OR "Sindhospi" OR "honorários médicos" OR "cooperativa médica" OR "clínica" OR "centro médico" OR "mercado de saúde" OR "investimento em saúde")
-",
+      "url": "https://news.google.com/rss/search?q=%28%22Rio+Grande+do+Norte%22+OR+Para%C3%ADba%29+%28Sinmed+OR+Simed+OR+%22CRM-RN%22+OR+%22CRM-PB%22+OR+Sindhosrn+OR+Sindhospi+OR+%22sa%C3%BAde+suplementar%22%29+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "filtrar_por_palavras_chave": false
     },
     {
-      "nome": "Google Alertas 4 — Diários Oficiais (DOE-RN e DOE-PB)",
-      "categoria": "diarios_oficiais",
-      "url": "(site:diariooficial.rn.gov.br OR site:auniao.pb.gov.br) ("oncologia" OR "hematologia" OR "hemoterapia" OR "transplante" OR "alto custo" OR "credenciamento" OR "Sesap" OR "SES-PB" OR "hospital")
-",
+      "nome": "Google News — Portais Locais RN e PB (Saúde)",
+      "categoria": "portais_locais",
+      "url": "https://news.google.com/rss/search?q=%28site%3Atribunadonorte.com.br+OR+site%3Ablogdobg.com.br+OR+site%3Aagorarn.com.br+OR+site%3Ajornaldaparaiba.com.br+OR+site%3Aclickpb.com.br%29+%28sa%C3%BAde+OR+hospital+OR+SUS+OR+Unimed%29+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "filtrar_por_palavras_chave": false
     }
   ],
