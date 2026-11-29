@@ -1,6 +1,6 @@
 {
   "configuracoes": {
-    "modelo_gemini": "gemini-2.5-flash",
+    "modelo_gemini": "gemini-3.8-flash",
     "voz_tts": "pt-BR-AntonioNeural",
     "velocidade_voz": "+5%",
     "max_minutos_audio": 10,
@@ -44,6 +44,18 @@
       "categoria": "portais_locais",
       "url": "https://news.google.com/rss/search?q=%28site%3Atribunadonorte.com.br+OR+site%3Ablogdobg.com.br+OR+site%3Aagorarn.com.br+OR+site%3Ajornaldaparaiba.com.br+OR+site%3Aclickpb.com.br%29+%28sa%C3%BAde+OR+hospital+OR+SUS+OR+Unimed%29+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
       "filtrar_por_palavras_chave": false
+    },
+    {
+      "nome": "Google News — ANS (Saúde Suplementar Nacional)",
+      "categoria": "ans",
+      "url": "https://news.google.com/rss/search?q=%28site%3Agov.br%2Fans+OR+%22Ag%C3%AAncia+Nacional+de+Sa%C3%BAde+Suplementar%22%29+%28%22sa%C3%BAde+suplementar%22+OR+%22plano+de+sa%C3%BAde%22+OR+operadora+OR+rol+OR+reajuste+OR+portaria%29+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "filtrar_por_palavras_chave": false
+    },
+    {
+      "nome": "Google News — Ministério da Saúde (SUS e Alta Complexidade)",
+      "categoria": "ministerio_saude",
+      "url": "https://news.google.com/rss/search?q=%28site%3Agov.br%2Fsaude+OR+%22Minist%C3%A9rio+da+Sa%C3%BAde%22%29+%28oncologia+OR+hematologia+OR+hemoterapia+OR+transplante+OR+%22alta+complexidade%22+OR+habilita%C3%A7%C3%A3o+OR+repasse%29+when:3d&hl=pt-BR&gl=BR&ceid=BR:pt-419",
+      "filtrar_por_palavras_chave": false
     }
   ],
   "feeds_diretos": [
@@ -60,40 +72,10 @@
       "filtrar_por_palavras_chave": true
     },
     {
-      "nome": "Governo do RN",
-      "categoria": "governo_rn",
-      "url": "http://www.rn.gov.br/feed/",
-      "filtrar_por_palavras_chave": true
-    },
-    {
       "nome": "Governo da Paraíba",
       "categoria": "governo_pb",
       "url": "https://paraiba.pb.gov.br/noticias/RSS",
       "filtrar_por_palavras_chave": true
-    },
-    {
-      "nome": "Ministério da Saúde",
-      "categoria": "ministerio_saude",
-      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/RSS",
-      "filtrar_por_palavras_chave": true
-    },
-    {
-      "nome": "ANS — Saúde Suplementar",
-      "categoria": "ans",
-      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/RSS",
-      "filtrar_por_palavras_chave": false
-    },
-    {
-      "nome": "Coren-RN",
-      "categoria": "conselhos",
-      "url": "http://www.coren-rn.gov.br/feed/",
-      "filtrar_por_palavras_chave": false
-    },
-    {
-      "nome": "Coren-PB",
-      "categoria": "conselhos",
-      "url": "http://www.corenpb.gov.br/feed/",
-      "filtrar_por_palavras_chave": false
     }
   ],
   "palavras_chave_filtro_feeds_gerais": [
