@@ -286,15 +286,28 @@ Retorne EXCLUSIVAMENTE um objeto JSON válido seguindo exatamente esta estrutura
 }}
 """.strip()
 
+    import time
+
     client = genai.Client(api_key=api_key)
-    response = client.models.generate_content(
-        model=modelo,
-        contents=prompt,
-        config=types.GenerateContentConfig(
-            response_mime_type="application/json",
-            temperature=0.3,
-        ),
-    )
+    esperas = [20, 40, 60, 90, 120]
+    for tentativa, espera in enumerate(esperas, start=1):
+        try:
+            response = client.models.generate_content(
+                model=modelo,
+                contents=prompt,
+                config=types.GenerateContentConfig(
+                    response_mime_type="application/json",
+                    temperature=0.3,
+                ),
+            )
+            break
+        except Exception as e:
+            erro_str = str(e)
+            if ("503" in erro_str or "429" in erro_str or "UNAVAILABLE" in erro_str) and tentativa < len(esperas):
+                print(f"[AVISO] API ocupada (tentativa {tentativa}/{len(esperas)}). Aguardando {espera}s...")
+                time.sleep(espera)
+            else:
+                raise
 
     dados = json.loads(response.text)
 
