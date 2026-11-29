@@ -1,0 +1,51 @@
+name: Briefing Diário Radar Saúde RN-PB
+
+on:
+  schedule:
+    # Executa de segunda a sexta às 06:00 (Horário de Brasília / UTC-3 = 09:00 UTC)
+    - cron: '0 9 * * 1-5'
+  workflow_dispatch:
+    inputs:
+      forcar_execucao:
+        description: 'Forçar execução mesmo em fim de semana (true/false)'
+        required: false
+        default: 'true'
+
+permissions:
+  contents: write
+
+jobs:
+  gerar-briefing:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Instalar dependências
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Gerar briefing diário em áudio e atualizar página
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GOOGLE_DRIVE_FOLDER_ID: ${{ secrets.GOOGLE_DRIVE_FOLDER_ID }}
+          GOOGLE_SERVICE_ACCOUNT_JSON: ${{ secrets.GOOGLE_SERVICE_ACCOUNT_JSON }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          FORCE_RUN: ${{ github.event.inputs.forcar_execucao || 'false' }}
+        run: python gerar_briefing.py
+
+      - name: Publicar alterações no repositório (GitHub Pages)
+        run: |
+          mkdir -p episodios
+          git config user.name "Radar Saude Bot"
+          git config user.email "bot@radar-saude-rn-pb.local"
+          git add episodios/ historico.json index.html podcast.xml
+          git diff --staged --quiet || git commit -m "Briefing diário $(date -u +'%Y-%m-%d')"
+          git push
