@@ -647,16 +647,44 @@ def gerar_index_html(historico: Dict[str, Any], config: Dict[str, Any]) -> None:
     INDEX_HTML_PATH.write_text(pagina, encoding="utf-8")
 
 
+def garantir_capa_podcast() -> None:
+    import struct
+    import zlib
+
+    capa_path = BASE_DIR / "capa.png"
+    if capa_path.exists():
+        return
+    largura, altura = 1400, 1400
+    raw_rows = bytearray()
+    for y in range(altura):
+        raw_rows.append(0)
+        if 520 <= y <= 880:
+            raw_rows.extend(b"\x1d\x4e\xd8" * largura)
+        else:
+            raw_rows.extend(b"\x0f\x17\x2a" * largura)
+
+    def chunk(tag: bytes, data: bytes) -> bytes:
+        return struct.pack("!I", len(data)) + tag + data + struct.pack("!I", zlib.crc32(tag + data) & 0xFFFFFFFF)
+
+    ihdr = struct.pack("!IIBBBBB", largura, altura, 8, 2, 0, 0, 0)
+    idat = zlib.compress(bytes(raw_rows), level=6)
+    png = b"\x89PNG\r\n\x1a\n" + chunk(b"IHDR", ihdr) + chunk(b"IDAT", idat) + chunk(b"IEND", b"")
+    capa_path.write_bytes(png)
+
+
 def gerar_podcast_xml(historico: Dict[str, Any], config: Dict[str, Any]) -> None:
+    garantir_capa_podcast()
     cfg = config["configuracoes"]
     titulo_site = html.escape(cfg.get("titulo_site", "Radar Saúde RN–PB"))
     subtitulo_site = html.escape(cfg.get("subtitulo_site", ""))
-    url_base = obter_url_base(config)
+    url_base = obter_url_base(config) or "https://rdas-hub.github.io/radar-saude-rn-pb"
+    feed_url = html.escape(f"{url_base}/podcast.xml")
+    capa_url = html.escape(f"{url_base}/capa.png")
 
     itens_xml = []
     for ep in reversed(historico.get("episodios", [])[-30:]):
         audio_rel = ep["arquivo_audio"]
-        audio_url = f"{url_base}/{audio_rel}" if url_base else audio_rel
+        audio_url = f"{url_base}/{audio_rel}"
         arq_path = BASE_DIR / audio_rel
         tamanho = arq_path.stat().st_size if arq_path.exists() else 0
         pub_rfc = ep.get("pub_rfc2822", email.utils.format_datetime(datetime.datetime.now(TZ_BRT)))
@@ -667,18 +695,28 @@ def gerar_podcast_xml(historico: Dict[str, Any], config: Dict[str, Any]) -> None
       <guid isPermaLink="false">{html.escape(ep["data_iso"])}</guid>
       <enclosure url="{html.escape(audio_url)}" length="{tamanho}" type="audio/mpeg" />
       <itunes:duration>{formatar_duracao(ep["duracao_seg"])}</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
     </item>""")
 
-    link_site = html.escape(url_base or "https://example.com")
+    link_site = html.escape(url_base)
     xml = f"""<?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>{titulo_site}</title>
     <link>{link_site}</link>
+    <atom:link href="{feed_url}" rel="self" type="application/rss+xml" />
     <description>{subtitulo_site}</description>
     <language>pt-br</language>
     <itunes:author>Radar Saúde RN–PB</itunes:author>
-    <itunes:explicit>no</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Radar Saúde RN–PB</itunes:name>
+      <itunes:email>bot@radar-saude-rn-pb.local</itunes:email>
+    </itunes:owner>
+    <itunes:image href="{capa_url}" />
+    <itunes:category text="News">
+      <itunes:category text="Business News" />
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
 {chr(10).join(itens_xml)}
   </channel>
 </rss>
