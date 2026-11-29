@@ -46,6 +46,6 @@ jobs:
           mkdir -p episodios
           git config user.name "Radar Saude Bot"
           git config user.email "bot@radar-saude-rn-pb.local"
-          git add episodios/ historico.json index.html podcast.xml
+          git add episodios/ historico.json index.html podcast.xml capa.png
           git diff --staged --quiet || git commit -m "Briefing diário $(date -u +'%Y-%m-%d')"
           git push
