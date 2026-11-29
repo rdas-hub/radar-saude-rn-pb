@@ -6,16 +6,153 @@
   <title>Radar Saúde RN–PB</title>
   <link rel="alternate" type="application/rss+xml" title="Radar Saúde RN–PB (Podcast)" href="podcast.xml" />
   <style>
-    :root { --bg: #f6f7f9; --surface: #ffffff; --text: #161c24; --muted: #5a6573; --accent: #1d4ed8; --border: #e2e8f0; }
+    :root {
+      --bg: #f6f7f9;
+      --surface: #ffffff;
+      --text: #161c24;
+      --muted: #5a6573;
+      --accent: #1d4ed8;
+      --border: #e2e8f0;
+    }
     * { box-sizing: border-box; }
-    body { margin: 0; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; background: var(--bg); color: var(--text); line-height: 1.55; }
-    .container { max-width: 760px; margin: 0 auto; padding: 28px 18px 60px; }
-    header { margin-bottom: 24px; border-bottom: 1px solid var(--border); padding-bottom: 16px; }
-    header h1 { margin: 0 0 6px; font-size: 1.7rem; letter-spacing: -0.02em; }
-    header p { margin: 0; color: var(--muted); font-size: 0.95rem; }
-    .card { background: var(--surface); border: 1px solid var(--border); border-left: 4px solid var(--accent); border-radius: 12px; padding: 20px; }
-    h2 { margin: 0 0 10px; font-size: 1.15rem; }
-    p { margin: 0; color: #2b3440; font-size: 0.95rem; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.55;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 28px 18px 60px;
+    }
+    header {
+      margin-bottom: 24px;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 16px;
+    }
+    header h1 {
+      margin: 0 0 6px;
+      font-size: 1.7rem;
+      letter-spacing: -0.02em;
+    }
+    header p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    .rss-link {
+      display: inline-block;
+      margin-top: 10px;
+      font-size: 0.85rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .card {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 20px;
+      margin-bottom: 16px;
+    }
+    .card.destaque {
+      border-left: 4px solid var(--accent);
+    }
+    .meta {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.82rem;
+      color: var(--muted);
+      margin-bottom: 8px;
+    }
+    .badge {
+      background: #e8efff;
+      color: var(--accent);
+      font-weight: 600;
+      padding: 2px 8px;
+      border-radius: 999px;
+    }
+    h2, h3 {
+      margin: 0 0 12px;
+      font-size: 1.15rem;
+      line-height: 1.35;
+    }
+    audio {
+      width: 100%;
+      margin: 8px 0 10px;
+    }
+    .controles-velocidade {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 6px;
+      margin-bottom: 12px;
+      font-size: 0.82rem;
+      color: var(--muted);
+    }
+    .controles-velocidade button {
+      border: 1px solid var(--border);
+      background: var(--bg);
+      color: var(--text);
+      border-radius: 6px;
+      padding: 4px 8px;
+      cursor: pointer;
+      font-size: 0.8rem;
+    }
+    .controles-velocidade button:hover {
+      border-color: var(--accent);
+      color: var(--accent);
+    }
+    .download-btn {
+      margin-left: auto;
+      font-size: 0.82rem;
+      color: var(--accent);
+      text-decoration: none;
+      font-weight: 600;
+    }
+    .resumo {
+      margin: 8px 0 0;
+      font-size: 0.94rem;
+      color: #2b3440;
+    }
+    details {
+      margin-top: 12px;
+      font-size: 0.86rem;
+    }
+    summary {
+      cursor: pointer;
+      color: var(--muted);
+      font-weight: 600;
+    }
+    .fontes {
+      margin: 8px 0 0;
+      padding-left: 18px;
+    }
+    .fontes li {
+      margin-bottom: 5px;
+    }
+    .fontes a {
+      color: var(--text);
+      text-decoration: underline;
+    }
+    .fonte-tag {
+      color: var(--muted);
+      font-size: 0.8rem;
+    }
+    .secao-titulo {
+      font-size: 0.9rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--muted);
+      margin: 28px 0 12px;
+    }
+    .vazio {
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
   </style>
 </head>
 <body>
@@ -23,11 +160,41 @@
     <header>
       <h1>Radar Saúde RN–PB</h1>
       <p>Briefing executivo diário (segunda a sexta) sobre o mercado de saúde no Rio Grande do Norte e na Paraíba</p>
+      <a class="rss-link" href="podcast.xml">Assinar via Feed de Podcast (RSS / Apple Podcasts)</a>
     </header>
-    <section class="card">
-      <h2>Pronto para a primeira edição</h2>
-      <p>A automação roda de segunda a sexta às 06h00 (horário de Brasília). Para testar agora, acesse a aba <strong>Actions</strong> no GitHub e clique em <strong>Run workflow</strong>.</p>
-    </section>
+
+    
+        <section class="card destaque">
+          <div class="meta">
+            <span class="badge">Edição mais recente</span>
+            <span>29/11/2026 &middot; 03:03</span>
+          </div>
+          <h2>Radar Saúde RN–PB (29/11/2026): Impactos cibernéticos na Unimed, Hemonorte crítico e oncologia na PB</h2>
+          <audio id="player-principal" controls preload="metadata" src="episodios/radar-saude-2026-11-29.mp3"></audio>
+          <div class="controles-velocidade">
+            <span>Velocidade:</span>
+            <button onclick="setSpeed(1)">1.0x</button>
+            <button onclick="setSpeed(1.25)">1.25x</button>
+            <button onclick="setSpeed(1.5)">1.5x</button>
+            <button onclick="setSpeed(1.75)">1.75x</button>
+            <a class="download-btn" href="episodios/radar-saude-2026-11-29.mp3" download>Baixar MP3</a>
+          </div>
+          <p class="resumo">A Unimed Natal lida com impactos operacionais e financeiros após ataque hacker. No SUS potiguar, o Hemonorte entra em estado crítico de estoque, o HUOL recebe aporte de 1,5 milhão de reais e o Samu registra salto de atendimentos psiquiátricos. Na Paraíba, projeções do INCA apontam que o câncer de próstata superará o de mama até 2028, exigindo readequação da rede de alta complexidade.</p>
+          <details><summary>Fontes consultadas (10)</summary><ul class="fontes"><li><a href="https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjWVYyOGFOWjJxb1JzdHJ2UzQ3SFVZMktjNHBhTG5hUXdZblJVQmFQbmxnb2dxOUJTSkZud1Y4d1VKckZVcmhaWXhTSk9NOFNXU2J5WF92b0E0bmJuRDdPUHZZZTBKMWd6?oc=5" target="_blank" rel="noopener">As duas contas da Unimed Natal depois do ataque hacker - Blog do Dina</a> <span class="fonte-tag">Google News — Saúde Privada e Hospitais RN</span></li><li><a href="https://news.google.com/rss/articles/CBMi1AFBVV95cUxONnI4QnhoSkxTemhuT2JQNFBYQnBkZW83elpwWVQ0eFV3aTEyNFZBVUZ3czRHU2VJeGEyNGRzQ2dEdUh6WVE0bm94dHJCYjFnOWtHUm1Hc2VLcmEtSXRaVFpCVFA2bjYtWGE4ZEYwVmFJRERIb1Mwc2laSnJlSG1sX1J0SlRha2VhbElJQlFGZVlhMkNtc0w3bVhCWWRBUXJRQUY3N2xWZUFLZVI4TjlNWFRRYWFGYXp3U0tGX0tHNmFOYTdETzlyU2F5Rmh1RG50aG55MQ?oc=5" target="_blank" rel="noopener">Paraíba deve registrar mais casos de câncer de próstata do que de mama entre 2026 e 2028, estima INCA - Folha Patoense</a> <span class="fonte-tag">Google News — Saúde Privada e Hospitais PB</span></li><li><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRDJQbFBWNGRXZHBqSV8zMkQ1SVEwdU93X3Y1MDN4bExydVlBTG5Xd3huMFVEbnFsSy1FZ1FPNmx5Q0M2WDhmcHNBYUd0dGJSMThYV2NjeW1rbUtFel9pWHpIV0pFbWpyR1F4N1BBT3U3Sk9qM2QxNHU3MElfVXRBMEI1WFJNSmdiNnhMQ2t1TDEwdlVHdHJ1ejRmTXRBd2VIOVRPcnhzZXItSlNrUWZDQ2lZd0ZyXzZpbzdiN3V2WDdGMHfSAcgBQVVfeXFMUEhrZ2NHbndxU3Vmd3NnM0ZBTDNrdVNtMWowZVU4NlBlLUxqZzQ1UmtoMWJ0enNOT1I2aFcyaHV5YVhWbmlVV1ExQW1BUG5IVFlaRG1MM0ROOFRHV3VWblk0R1BubTY3NWlpRHFZdzBBM2YtSUZEMnBRclpJczRSNVVBQlcwd1JHQjhlbjQxSmE3b01vX1AwRmNMaVhIM3UzdkxGbG52VFpVeEhOLTVwMjl3Njh4WldFNkJ2ZzN1c1hDWDNoc1ZjU2Q?oc=5" target="_blank" rel="noopener">Hemonorte alerta para estoque de sangue; dados da Sesap explanam situação grave - BNews RN</a> <span class="fonte-tag">Google News — SUS, Sesap e Alta Complexidade (RN e PB)</span></li><li><a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDdEM05VR25MeUNaOXlxc1QySUg5R3JSQlVMSU9MMzBKQUlna1Q1Q05uSW51WndVMnZ2UzloazhlQzl5VFlyUzNyajk4eVhiVU5ucHc1SG5sb3MzVzZaaVRobzdtQlRoVXYwMVpFSXJGczNrLV9vWmFnRmxnMk9qYnF1SkVYaFYzR0lmWUtMdjFfT0tiNndQSVJMZVBmOVBUSHVURXBqZkRPbmpEY2c?oc=5" target="_blank" rel="noopener">RN tem quase 15 mil casos notificados de dengue este ano; 4 óbitos confirmados - DeFato.com</a> <span class="fonte-tag">Google News — SUS, Sesap e Alta Complexidade (RN e PB)</span></li><li><a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxQaDNQQnhhZ002WjhTUklSajNBTk11ZGRwZjZKY2x4M2VUVV85SUpobWdTMlc2Z3I5aXRJMGdkcWtsNEh0bFVZMXB3amNTazF1R0hjSExoYzdVQ3M0NzdIMlJDNWhNQ1JPdVNSazc5VDBiRDlBTW9oVEctcVZSSnBlZDNBbE9yOG52VDZyMnNiTFNCMGRQMzI5SjZoczNJOUJZMm1YV0stSkZGSWwxeVR2NW1ZbVFvQQ?oc=5" target="_blank" rel="noopener">Zenaide Maia anuncia R$ 1,5 milhão para equipar o Hospital Universitário Onofre Lopes, em Natal - RN News</a> <span class="fonte-tag">Google News — SUS, Sesap e Alta Complexidade (RN e PB)</span></li><li><a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxNTkpPdnNiekJoLUFDaFI4ZE5zLTVtYU52ZGd1bG5HSW5KMnF6NjRoeWVnOHFtZUQzbjRQM2hSSjRfeWdINXprbTV1ekhGbXZIVWwwejRoRkw1LXg5OGJWVkRPV1B1Q2dUalJ0bnBlbXFRY1lTRm5pUS1WbXcweFJTUVkyN1pwNm1Ta1p1dDFzUnl4WkJlVjh4YnhKWTViOHc2THZWTjdpYVJNZTNYb2xVM3Zvazh0b0hYSXRWaNIBwgFBVV95cUxNSklwdmpQU0lRYm1oMGtrMzY0YUU1WG5BNHRwWjdnUlA5cmlBQm1aSUo2bG0yOW1wcE8xZGlJYzlLYXVGR0t0QWRYSkVJYVlOWGpnbFJFeTQzelNEQU9lRTdIbkhsa0RlMDFnRjltVmkteUpzUjIxX2Jhamh4ZFBqU1BfSEJYRklWTjRYSm0wU1lQS1pvUUZha1RVOGZsMTVpbEJ5WEl2bnZFM2l4aTQ4ZTJjWTVwZ1ZXcFZTZ281TGstdw?oc=5" target="_blank" rel="noopener">RN registra quase 15 mil notificações de dengue e quatro mortes em 2026 - BNews RN</a> <span class="fonte-tag">Google News — SUS, Sesap e Alta Complexidade (RN e PB)</span></li><li><a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenpGUmhVdF9kME1GbmFjcnR1TzYxek9qSUlVdExfdzBiS2hoc01OdUdrTFV3aFl1aEx2ZkRPS0dMd3B2RXkxTndIQU1xYjBBMkNLYlhfTWJoNkJqb09HTDROank0Rm1acVBHZTg5d0hzb3h6NG95bGI0MjVwN1d3OXMtOHBmUUZCYU1xX0trZkZnSHc2S0Q2NTVzel94NHJCeVJ2SXZrYUZzYjBpOUxfUlV4TU50bzJGb3dCb3VJRlhFMFk?oc=5" target="_blank" rel="noopener">RN registra mais de 14 mil notificações de dengue em 2026; Estado reforça prevenção neste sábado (28) - CN Polícia</a> <span class="fonte-tag">Google News — SUS, Sesap e Alta Complexidade (RN e PB)</span></li><li><a href="https://news.google.com/rss/articles/CBMitwFBVV95cUxPOG5SOWFzTmNNTkpCdlAzRThaU0o1WWFQcUNSM0t6TTRLbnBnTTJwY09nU3dqdktvemE1RVNGeVBkTjhGRWhoS19pdlNYYzYtczJLSFJJVUFqSXVSRDBnY0xKUHZFR204X0ZGbVhYVzc0eWdYLXI1Vy00NWFIdjZLdGdxWkhOWnR1TG1wRnB2eDVzUkZzZlFMZE1RbnplVm9XUGx1V2V1Uk1IMFlYMlVKWDdWMGdScGs?oc=5" target="_blank" rel="noopener">Cadu Xavier anunciará secretários de Educação, Saúde e Segurança nesta semana - Tribuna do Norte</a> <span class="fonte-tag">Google News — Portais Locais RN e PB (Saúde)</span></li><li><a href="https://news.google.com/rss/articles/CBMif0FVX3lxTE82dkdBUHZrR1VLN0FnMnpGbURZZFI5VDdpa3hKdndvdHJFdnVLSEpuRHFCLWduMEV5akRWZF9kbUV1bHVCeGI4eW83YjZsc2l5dmgwaVhkZ0t0TjFaSjhnN0RnOGZGZGkwNnp5UVJUclRGdlBXWGhSb3RHNERRaFU?oc=5" target="_blank" rel="noopener">Samu de Natal registra 472 ocorrências psiquiátricas em outubro, mais que o triplo de setembro - Agora RN</a> <span class="fonte-tag">Google News — Portais Locais RN e PB (Saúde)</span></li><li><a href="https://news.google.com/rss/articles/CBMiygFBVV95cUxPam9NZVI5bDRKOUpMX2tTVTdaOXVZNlpVdFJIeXlkcVNueGd0NWlWdkNYRWNhSTV1a3ZSQTBHRlR2UFV5VHNKOWZraTI4VkVvLXhMNW83a3NkTm55OV9IVXYtVGJVZUVLTzdUZk5LZWxuVlZDa052b1VGLUF6MG9zQ0pwMkJ1SlRWbGpPaG9PYS1OQkE4ZnRqdVA5UF9IUFZaZVVjT21URUJ5NV9Hdk42ck8tdXVuV0JSSmhLbEc3Sy0yZ0xKVTlJTUZR0gHKAUFVX3lxTE9qb01lUjlsNEo5Skxfa1NVN1o5dVk2WlV0Ukh5eWRxU254Z3Q1aVZ2Q1hFY2FJNXVrdlJBMEdGVHZQVXlUc0o5ZmtpMjhWRW8teEw1bzdrc2RObnk5X0hVdi1UYlVlRUtPN1RmTktlbG5WVkNrTnZvVUYtQXowb3NDSnAyQnVKVFZsak9ob09hLU5CQThmdGp1UDlQX0hQVlplVWNPbVRFQnk1X0d2TjZyTy11dW5XQlJKaEtsRzdLLTJnTEpVOUlNRlE?oc=5" target="_blank" rel="noopener">Paraíba terá mais casos de câncer de próstata que de mama nos próximos anos, aponta INCA - Jornal da Paraíba</a> <span class="fonte-tag">Google News — Portais Locais RN e PB (Saúde)</span></li></ul></details>
+        </section>
+        
+
+    <div class="secao-titulo">Edições anteriores</div>
+    <p class="vazio">Nenhum episódio anterior no arquivo.</p>
   </div>
+
+  <script>
+    function setSpeed(rate) {
+      const player = document.getElementById('player-principal');
+      if (player) {
+        player.playbackRate = rate;
+      }
+    }
+  </script>
 </body>
 </html>

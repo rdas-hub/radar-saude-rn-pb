@@ -2,10 +2,18 @@
 <rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
   <channel>
     <title>Radar Saúde RN–PB</title>
-    <link>https://github.com</link>
+    <link>https://rdas-hub.github.io/radar-saude-rn-pb</link>
     <description>Briefing executivo diário (segunda a sexta) sobre o mercado de saúde no Rio Grande do Norte e na Paraíba</description>
     <language>pt-br</language>
     <itunes:author>Radar Saúde RN–PB</itunes:author>
     <itunes:explicit>no</itunes:explicit>
+    <item>
+      <title>Radar Saúde RN–PB (29/11/2026): Impactos cibernéticos na Unimed, Hemonorte crítico e oncologia na PB</title>
+      <description>A Unimed Natal lida com impactos operacionais e financeiros após ataque hacker. No SUS potiguar, o Hemonorte entra em estado crítico de estoque, o HUOL recebe aporte de 1,5 milhão de reais e o Samu registra salto de atendimentos psiquiátricos. Na Paraíba, projeções do INCA apontam que o câncer de próstata superará o de mama até 2028, exigindo readequação da rede de alta complexidade.</description>
+      <pubDate>Sun, 29 Nov 2026 15:10:12 -0300</pubDate>
+      <guid isPermaLink="false">2026-11-29</guid>
+      <enclosure url="https://rdas-hub.github.io/radar-saude-rn-pb/episodios/radar-saude-2026-11-29.mp3" length="1096848" type="audio/mpeg" />
+      <itunes:duration>03:03</itunes:duration>
+    </item>
   </channel>
 </rss>
