@@ -1,5 +1,5 @@
 {
-  "ultima_execucao": "2026-11-29T15:10:12.838472-03:00",
+  "ultima_execucao": "2026-11-29T15:38:25.115120-03:00",
   "urls_vistas": {
     "eb2506d4037fde442eec2b01": "2026-11-29",
     "e2ed614064f36c4ee569a597": "2026-11-29",
@@ -43,76 +43,24 @@
     "568af87d64b717aab98d9538": "2026-11-29",
     "a716681c891f91135db99bc5": "2026-11-29",
     "340281e3e1af920c5f5a2b37": "2026-11-29",
-    "6a120837420ead8563c39ef2": "2026-11-29"
+    "6a120837420ead8563c39ef2": "2026-11-29",
+    "fcc41116f44743af1bd26bba": "2026-11-29",
+    "9b3ef8cd9ab7439a7b4a17f2": "2026-11-29",
+    "4ff774e353fb4724795a01a5": "2026-11-29",
+    "e1559200ea662bdc330ffc48": "2026-11-29",
+    "6720a6d5718d0f5d2304c579": "2026-11-29"
   },
   "episodios": [
     {
       "data_iso": "2026-11-29",
       "data_br": "29/11/2026",
-      "pub_rfc2822": "Sun, 29 Nov 2026 15:10:12 -0300",
-      "titulo": "Radar Saúde RN–PB (29/11/2026): Impactos cibernéticos na Unimed, Hemonorte crítico e oncologia na PB",
-      "resumo_executivo": "A Unimed Natal lida com impactos operacionais e financeiros após ataque hacker. No SUS potiguar, o Hemonorte entra em estado crítico de estoque, o HUOL recebe aporte de 1,5 milhão de reais e o Samu registra salto de atendimentos psiquiátricos. Na Paraíba, projeções do INCA apontam que o câncer de próstata superará o de mama até 2028, exigindo readequação da rede de alta complexidade.",
-      "topicos_cobertos": [
-        "Desdobramentos do ataque hacker na gestão e contas da Unimed Natal",
-        "Estoque crítico de sangue no Hemonorte e impacto na rede hospitalar do RN",
-        "Aporte de 1,5 milhão de reais para modernização do parque tecnológico do HUOL",
-        "Sobrecarga de urgências psiquiátricas no Samu de Natal e avanço da dengue no RN",
-        "Projeções do INCA para câncer de próstata superando câncer de mama na Paraíba"
-      ],
+      "pub_rfc2822": "Sun, 29 Nov 2026 15:38:25 -0300",
+      "titulo": "Radar Saúde RN–PB (29/11/2026): Sem novos fatos de impacto no mercado",
+      "resumo_executivo": "Não foram registradas novas movimentações regulatórias, financeiras ou operacionais relevantes no mercado de saúde suplementar e na gestão do SUS no Rio Grande do Norte e na Paraíba neste ciclo de monitoramento.",
+      "topicos_cobertos": [],
       "arquivo_audio": "episodios/radar-saude-2026-11-29.mp3",
-      "duracao_seg": 183,
-      "fontes_utilizadas": [
-        {
-          "titulo": "As duas contas da Unimed Natal depois do ataque hacker - Blog do Dina",
-          "fonte": "Google News — Saúde Privada e Hospitais RN",
-          "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBjWVYyOGFOWjJxb1JzdHJ2UzQ3SFVZMktjNHBhTG5hUXdZblJVQmFQbmxnb2dxOUJTSkZud1Y4d1VKckZVcmhaWXhTSk9NOFNXU2J5WF92b0E0bmJuRDdPUHZZZTBKMWd6?oc=5"
-        },
-        {
-          "titulo": "Paraíba deve registrar mais casos de câncer de próstata do que de mama entre 2026 e 2028, estima INCA - Folha Patoense",
-          "fonte": "Google News — Saúde Privada e Hospitais PB",
-          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONnI4QnhoSkxTemhuT2JQNFBYQnBkZW83elpwWVQ0eFV3aTEyNFZBVUZ3czRHU2VJeGEyNGRzQ2dEdUh6WVE0bm94dHJCYjFnOWtHUm1Hc2VLcmEtSXRaVFpCVFA2bjYtWGE4ZEYwVmFJRERIb1Mwc2laSnJlSG1sX1J0SlRha2VhbElJQlFGZVlhMkNtc0w3bVhCWWRBUXJRQUY3N2xWZUFLZVI4TjlNWFRRYWFGYXp3U0tGX0tHNmFOYTdETzlyU2F5Rmh1RG50aG55MQ?oc=5"
-        },
-        {
-          "titulo": "Hemonorte alerta para estoque de sangue; dados da Sesap explanam situação grave - BNews RN",
-          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQRDJQbFBWNGRXZHBqSV8zMkQ1SVEwdU93X3Y1MDN4bExydVlBTG5Xd3huMFVEbnFsSy1FZ1FPNmx5Q0M2WDhmcHNBYUd0dGJSMThYV2NjeW1rbUtFel9pWHpIV0pFbWpyR1F4N1BBT3U3Sk9qM2QxNHU3MElfVXRBMEI1WFJNSmdiNnhMQ2t1TDEwdlVHdHJ1ejRmTXRBd2VIOVRPcnhzZXItSlNrUWZDQ2lZd0ZyXzZpbzdiN3V2WDdGMHfSAcgBQVVfeXFMUEhrZ2NHbndxU3Vmd3NnM0ZBTDNrdVNtMWowZVU4NlBlLUxqZzQ1UmtoMWJ0enNOT1I2aFcyaHV5YVhWbmlVV1ExQW1BUG5IVFlaRG1MM0ROOFRHV3VWblk0R1BubTY3NWlpRHFZdzBBM2YtSUZEMnBRclpJczRSNVVBQlcwd1JHQjhlbjQxSmE3b01vX1AwRmNMaVhIM3UzdkxGbG52VFpVeEhOLTVwMjl3Njh4WldFNkJ2ZzN1c1hDWDNoc1ZjU2Q?oc=5"
-        },
-        {
-          "titulo": "RN tem quase 15 mil casos notificados de dengue este ano; 4 óbitos confirmados - DeFato.com",
-          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
-          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOeDdEM05VR25MeUNaOXlxc1QySUg5R3JSQlVMSU9MMzBKQUlna1Q1Q05uSW51WndVMnZ2UzloazhlQzl5VFlyUzNyajk4eVhiVU5ucHc1SG5sb3MzVzZaaVRobzdtQlRoVXYwMVpFSXJGczNrLV9vWmFnRmxnMk9qYnF1SkVYaFYzR0lmWUtMdjFfT0tiNndQSVJMZVBmOVBUSHVURXBqZkRPbmpEY2c?oc=5"
-        },
-        {
-          "titulo": "Zenaide Maia anuncia R$ 1,5 milhão para equipar o Hospital Universitário Onofre Lopes, em Natal - RN News",
-          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQaDNQQnhhZ002WjhTUklSajNBTk11ZGRwZjZKY2x4M2VUVV85SUpobWdTMlc2Z3I5aXRJMGdkcWtsNEh0bFVZMXB3amNTazF1R0hjSExoYzdVQ3M0NzdIMlJDNWhNQ1JPdVNSazc5VDBiRDlBTW9oVEctcVZSSnBlZDNBbE9yOG52VDZyMnNiTFNCMGRQMzI5SjZoczNJOUJZMm1YV0stSkZGSWwxeVR2NW1ZbVFvQQ?oc=5"
-        },
-        {
-          "titulo": "RN registra quase 15 mil notificações de dengue e quatro mortes em 2026 - BNews RN",
-          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
-          "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNTkpPdnNiekJoLUFDaFI4ZE5zLTVtYU52ZGd1bG5HSW5KMnF6NjRoeWVnOHFtZUQzbjRQM2hSSjRfeWdINXprbTV1ekhGbXZIVWwwejRoRkw1LXg5OGJWVkRPV1B1Q2dUalJ0bnBlbXFRY1lTRm5pUS1WbXcweFJTUVkyN1pwNm1Ta1p1dDFzUnl4WkJlVjh4YnhKWTViOHc2THZWTjdpYVJNZTNYb2xVM3Zvazh0b0hYSXRWaNIBwgFBVV95cUxNSklwdmpQU0lRYm1oMGtrMzY0YUU1WG5BNHRwWjdnUlA5cmlBQm1aSUo2bG0yOW1wcE8xZGlJYzlLYXVGR0t0QWRYSkVJYVlOWGpnbFJFeTQzelNEQU9lRTdIbkhsa0RlMDFnRjltVmkteUpzUjIxX2Jhamh4ZFBqU1BfSEJYRklWTjRYSm0wU1lQS1pvUUZha1RVOGZsMTVpbEJ5WEl2bnZFM2l4aTQ4ZTJjWTVwZ1ZXcFZTZ281TGstdw?oc=5"
-        },
-        {
-          "titulo": "RN registra mais de 14 mil notificações de dengue em 2026; Estado reforça prevenção neste sábado (28) - CN Polícia",
-          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
-          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQenpGUmhVdF9kME1GbmFjcnR1TzYxek9qSUlVdExfdzBiS2hoc01OdUdrTFV3aFl1aEx2ZkRPS0dMd3B2RXkxTndIQU1xYjBBMkNLYlhfTWJoNkJqb09HTDROank0Rm1acVBHZTg5d0hzb3h6NG95bGI0MjVwN1d3OXMtOHBmUUZCYU1xX0trZkZnSHc2S0Q2NTVzel94NHJCeVJ2SXZrYUZzYjBpOUxfUlV4TU50bzJGb3dCb3VJRlhFMFk?oc=5"
-        },
-        {
-          "titulo": "Cadu Xavier anunciará secretários de Educação, Saúde e Segurança nesta semana - Tribuna do Norte",
-          "fonte": "Google News — Portais Locais RN e PB (Saúde)",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPOG5SOWFzTmNNTkpCdlAzRThaU0o1WWFQcUNSM0t6TTRLbnBnTTJwY09nU3dqdktvemE1RVNGeVBkTjhGRWhoS19pdlNYYzYtczJLSFJJVUFqSXVSRDBnY0xKUHZFR204X0ZGbVhYVzc0eWdYLXI1Vy00NWFIdjZLdGdxWkhOWnR1TG1wRnB2eDVzUkZzZlFMZE1RbnplVm9XUGx1V2V1Uk1IMFlYMlVKWDdWMGdScGs?oc=5"
-        },
-        {
-          "titulo": "Samu de Natal registra 472 ocorrências psiquiátricas em outubro, mais que o triplo de setembro - Agora RN",
-          "fonte": "Google News — Portais Locais RN e PB (Saúde)",
-          "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE82dkdBUHZrR1VLN0FnMnpGbURZZFI5VDdpa3hKdndvdHJFdnVLSEpuRHFCLWduMEV5akRWZF9kbUV1bHVCeGI4eW83YjZsc2l5dmgwaVhkZ0t0TjFaSjhnN0RnOGZGZGkwNnp5UVJUclRGdlBXWGhSb3RHNERRaFU?oc=5"
-        },
-        {
-          "titulo": "Paraíba terá mais casos de câncer de próstata que de mama nos próximos anos, aponta INCA - Jornal da Paraíba",
-          "fonte": "Google News — Portais Locais RN e PB (Saúde)",
-          "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPam9NZVI5bDRKOUpMX2tTVTdaOXVZNlpVdFJIeXlkcVNueGd0NWlWdkNYRWNhSTV1a3ZSQTBHRlR2UFV5VHNKOWZraTI4VkVvLXhMNW83a3NkTm55OV9IVXYtVGJVZUVLTzdUZk5LZWxuVlZDa052b1VGLUF6MG9zQ0pwMkJ1SlRWbGpPaG9PYS1OQkE4ZnRqdVA5UF9IUFZaZVVjT21URUJ5NV9Hdk42ck8tdXVuV0JSSmhLbEc3Sy0yZ0xKVTlJTUZR0gHKAUFVX3lxTE9qb01lUjlsNEo5Skxfa1NVN1o5dVk2WlV0Ukh5eWRxU254Z3Q1aVZ2Q1hFY2FJNXVrdlJBMEdGVHZQVXlUc0o5ZmtpMjhWRW8teEw1bzdrc2RObnk5X0hVdi1UYlVlRUtPN1RmTktlbG5WVkNrTnZvVUYtQXowb3NDSnAyQnVKVFZsak9ob09hLU5CQThmdGp1UDlQX0hQVlplVWNPbVRFQnk1X0d2TjZyTy11dW5XQlJKaEtsRzdLLTJnTEpVOUlNRlE?oc=5"
-        }
-      ]
+      "duracao_seg": 24,
+      "fontes_utilizadas": []
     }
   ]
 }

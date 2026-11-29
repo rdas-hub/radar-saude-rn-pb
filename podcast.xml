@@ -1,19 +1,29 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd">
+<rss version="2.0" xmlns:itunes="http://www.itunes.com/dtds/podcast-1.0.dtd" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Radar Saúde RN–PB</title>
     <link>https://rdas-hub.github.io/radar-saude-rn-pb</link>
+    <atom:link href="https://rdas-hub.github.io/radar-saude-rn-pb/podcast.xml" rel="self" type="application/rss+xml" />
     <description>Briefing executivo diário (segunda a sexta) sobre o mercado de saúde no Rio Grande do Norte e na Paraíba</description>
     <language>pt-br</language>
     <itunes:author>Radar Saúde RN–PB</itunes:author>
-    <itunes:explicit>no</itunes:explicit>
+    <itunes:owner>
+      <itunes:name>Radar Saúde RN–PB</itunes:name>
+      <itunes:email>bot@radar-saude-rn-pb.local</itunes:email>
+    </itunes:owner>
+    <itunes:image href="https://rdas-hub.github.io/radar-saude-rn-pb/capa.png" />
+    <itunes:category text="News">
+      <itunes:category text="Business News" />
+    </itunes:category>
+    <itunes:explicit>false</itunes:explicit>
     <item>
-      <title>Radar Saúde RN–PB (29/11/2026): Impactos cibernéticos na Unimed, Hemonorte crítico e oncologia na PB</title>
-      <description>A Unimed Natal lida com impactos operacionais e financeiros após ataque hacker. No SUS potiguar, o Hemonorte entra em estado crítico de estoque, o HUOL recebe aporte de 1,5 milhão de reais e o Samu registra salto de atendimentos psiquiátricos. Na Paraíba, projeções do INCA apontam que o câncer de próstata superará o de mama até 2028, exigindo readequação da rede de alta complexidade.</description>
-      <pubDate>Sun, 29 Nov 2026 15:10:12 -0300</pubDate>
+      <title>Radar Saúde RN–PB (29/11/2026): Sem novos fatos de impacto no mercado</title>
+      <description>Não foram registradas novas movimentações regulatórias, financeiras ou operacionais relevantes no mercado de saúde suplementar e na gestão do SUS no Rio Grande do Norte e na Paraíba neste ciclo de monitoramento.</description>
+      <pubDate>Sun, 29 Nov 2026 15:38:25 -0300</pubDate>
       <guid isPermaLink="false">2026-11-29</guid>
-      <enclosure url="https://rdas-hub.github.io/radar-saude-rn-pb/episodios/radar-saude-2026-11-29.mp3" length="1096848" type="audio/mpeg" />
-      <itunes:duration>03:03</itunes:duration>
+      <enclosure url="https://rdas-hub.github.io/radar-saude-rn-pb/episodios/radar-saude-2026-11-29.mp3" length="144432" type="audio/mpeg" />
+      <itunes:duration>00:24</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
 </rss>
