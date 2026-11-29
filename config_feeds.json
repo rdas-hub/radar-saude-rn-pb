@@ -1,0 +1,148 @@
+{
+  "configuracoes": {
+    "modelo_gemini": "gemini-2.5-flash",
+    "voz_tts": "pt-BR-AntonioNeural",
+    "velocidade_voz": "+5%",
+    "max_minutos_audio": 10,
+    "max_palavras_roteiro": 1350,
+    "dias_memoria_episodios": 7,
+    "dias_retencao_urls": 21,
+    "dias_retencao_mp3": 45,
+    "horas_janela_padrao": 36,
+    "horas_janela_segunda": 84,
+    "titulo_site": "Radar Saúde RN–PB",
+    "subtitulo_site": "Briefing executivo diário (segunda a sexta) sobre o mercado de saúde no Rio Grande do Norte e na Paraíba",
+    "url_base_site": ""
+  },
+  "feeds_google_alertas": [
+    {
+      "nome": "Google Alertas 1 — Mercado Privado, Operadoras e Hospitais (RN e PB)",
+      "categoria": "saude_suplementar",
+      "url": "COLAR_AQUI_RSS_GOOGLE_ALERTAS_1",
+      "filtrar_por_palavras_chave": false
+    },
+    {
+      "nome": "Google Alertas 2 — Gestão Pública, SUS e Alta Complexidade (RN e PB)",
+      "categoria": "gestao_publica",
+      "url": "COLAR_AQUI_RSS_GOOGLE_ALERTAS_2",
+      "filtrar_por_palavras_chave": false
+    },
+    {
+      "nome": "Google Alertas 3 — Entidades Médicas, Honorários e Mercado (RN e PB)",
+      "categoria": "entidades_medicas",
+      "url": "COLAR_AQUI_RSS_GOOGLE_ALERTAS_3",
+      "filtrar_por_palavras_chave": false
+    },
+    {
+      "nome": "Google Alertas 4 — Diários Oficiais (DOE-RN e DOE-PB)",
+      "categoria": "diarios_oficiais",
+      "url": "COLAR_AQUI_RSS_GOOGLE_ALERTAS_4",
+      "filtrar_por_palavras_chave": false
+    }
+  ],
+  "feeds_diretos": [
+    {
+      "nome": "Agência Sebrae RN",
+      "categoria": "negocios_rn",
+      "url": "https://rn.agenciasebrae.com.br/feed/",
+      "filtrar_por_palavras_chave": true
+    },
+    {
+      "nome": "Agência Sebrae PB",
+      "categoria": "negocios_pb",
+      "url": "https://pb.agenciasebrae.com.br/feed/",
+      "filtrar_por_palavras_chave": true
+    },
+    {
+      "nome": "Governo do RN",
+      "categoria": "governo_rn",
+      "url": "http://www.rn.gov.br/feed/",
+      "filtrar_por_palavras_chave": true
+    },
+    {
+      "nome": "Governo da Paraíba",
+      "categoria": "governo_pb",
+      "url": "https://paraiba.pb.gov.br/noticias/RSS",
+      "filtrar_por_palavras_chave": true
+    },
+    {
+      "nome": "Ministério da Saúde",
+      "categoria": "ministerio_saude",
+      "url": "https://www.gov.br/saude/pt-br/assuntos/noticias/RSS",
+      "filtrar_por_palavras_chave": true
+    },
+    {
+      "nome": "ANS — Saúde Suplementar",
+      "categoria": "ans",
+      "url": "https://www.gov.br/ans/pt-br/assuntos/noticias/RSS",
+      "filtrar_por_palavras_chave": false
+    },
+    {
+      "nome": "Coren-RN",
+      "categoria": "conselhos",
+      "url": "http://www.coren-rn.gov.br/feed/",
+      "filtrar_por_palavras_chave": false
+    },
+    {
+      "nome": "Coren-PB",
+      "categoria": "conselhos",
+      "url": "http://www.corenpb.gov.br/feed/",
+      "filtrar_por_palavras_chave": false
+    }
+  ],
+  "palavras_chave_filtro_feeds_gerais": [
+    "saude",
+    "saúde",
+    "hospital",
+    "hospitais",
+    "sesap",
+    "ses-pb",
+    "sus",
+    "unimed",
+    "hapvida",
+    "humana",
+    "rede d'or",
+    "amil",
+    "smile saude",
+    "plano de saude",
+    "saude suplementar",
+    "ans",
+    "medic",
+    "clinica",
+    "oncolog",
+    "hematolog",
+    "hemoterap",
+    "transplante",
+    "tmo",
+    "medula",
+    "alta complexidade",
+    "unacon",
+    "cacon",
+    "leito",
+    "uti",
+    "cirurg",
+    "regulacao",
+    "contratualizacao",
+    "licitacao",
+    "medicamento",
+    "alto custo",
+    "sinmed",
+    "simed",
+    "crm-rn",
+    "crm-pb",
+    "sindhosrn",
+    "sindhospi",
+    "napoleao laureano",
+    "rio grande",
+    "liga contra o cancer",
+    "huol",
+    "nossa senhora das neves",
+    "sao lucas",
+    "promater",
+    "memorial sao francisco",
+    "hemocentro",
+    "hemonorte",
+    "hemoiba",
+    "banco de sangue"
+  ]
+}
