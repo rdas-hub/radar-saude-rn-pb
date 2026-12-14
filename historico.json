@@ -1,5 +1,5 @@
 {
-  "ultima_execucao": "2026-12-09T07:33:53.825773-03:00",
+  "ultima_execucao": "2026-12-14T07:44:32.458356-03:00",
   "urls_vistas": {
     "eb2506d4037fde442eec2b01": "2026-11-29",
     "e2ed614064f36c4ee569a597": "2026-11-29",
@@ -263,7 +263,87 @@
     "f6ebbf8aaf44d14cc638fc67": "2026-12-09",
     "36b81ef14556ec001eb5db87": "2026-12-09",
     "d075997585d368b01d684c59": "2026-12-09",
-    "3a6fb010f2c7f4b59e5b233c": "2026-12-09"
+    "3a6fb010f2c7f4b59e5b233c": "2026-12-09",
+    "c6b3331be45779a58b2e747e": "2026-12-14",
+    "4451a49d5435eaadcad9a945": "2026-12-14",
+    "dbc55dae6464d6b4ff26eb76": "2026-12-14",
+    "8ad6fad6f636187f875053a7": "2026-12-14",
+    "37065c838360617f37e3f921": "2026-12-14",
+    "fe6407a481f330e9efd23a9c": "2026-12-14",
+    "db3d73754ad5aff7799ae41a": "2026-12-14",
+    "1004b55987aa69f6f74d62fa": "2026-12-14",
+    "2f57863fc775d041a822fc3a": "2026-12-14",
+    "7482e2554d3dde03b2c569de": "2026-12-14",
+    "8fc177f9b3fda3066526ac5c": "2026-12-14",
+    "88aaa42ad568fd28d23e866a": "2026-12-14",
+    "794793698729fdab6bb3b2ae": "2026-12-14",
+    "34358874b1826fd2505df082": "2026-12-14",
+    "0c7db606176651c3c4800f53": "2026-12-14",
+    "50d6722b9da5273f2dbf9a68": "2026-12-14",
+    "986c21da8852061b8451bd4d": "2026-12-14",
+    "f401bd45c78dc8c0295c7422": "2026-12-14",
+    "4ab98f3bbb5ce3e6b0d878fa": "2026-12-14",
+    "370da5fd5a1f68e33f16abe7": "2026-12-14",
+    "26eb30a4d81584c238633ff0": "2026-12-14",
+    "2274249f4b34bf26a31175fe": "2026-12-14",
+    "c7f7009161f6eb480ac40d3d": "2026-12-14",
+    "351324f6baa926c504b1a18c": "2026-12-14",
+    "042700ce4e52f56f92874543": "2026-12-14",
+    "771178383aaba64aa368aa87": "2026-12-14",
+    "d1ece11760cd15ed2dddb2f6": "2026-12-14",
+    "412e015c71a15fd85d1e5454": "2026-12-14",
+    "c6dc5b7a276df226d8c13203": "2026-12-14",
+    "af1a44888cdce3106855f5e0": "2026-12-14",
+    "de71a0dbfe31385e424664ab": "2026-12-14",
+    "dddfa280a93dc739ea2e9dd8": "2026-12-14",
+    "c5046c61c63180e521e649e0": "2026-12-14",
+    "6473682d8d38597d182f334b": "2026-12-14",
+    "f09b5b7b0ba634a6d8371ed0": "2026-12-14",
+    "fd31277d0fb94aa5272c30a1": "2026-12-14",
+    "48b819f728daa3d7d8d979b6": "2026-12-14",
+    "010ba046c4d67641759c2f66": "2026-12-14",
+    "a609e05553c33d289025b913": "2026-12-14",
+    "eee54db9ab2f4a8f7d31ba4b": "2026-12-14",
+    "4f5c249c08261dec22f24c09": "2026-12-14",
+    "d69f086e2f2f788008c54e67": "2026-12-14",
+    "619364f9bdbfe53c5c0d521b": "2026-12-14",
+    "0d5dfacd170bb6405ec4a73a": "2026-12-14",
+    "9136a02ce7baf232fe1cf9ef": "2026-12-14",
+    "aa5c405dda02416a3d44c725": "2026-12-14",
+    "64a09f5f3fe2bbc37fb10c67": "2026-12-14",
+    "d324942c814a71b2fb38952c": "2026-12-14",
+    "669095419872460315a59ea7": "2026-12-14",
+    "dc256f8d8e3983dd9af8f6b9": "2026-12-14",
+    "be48e60a64aa6c24f7e6a0c9": "2026-12-14",
+    "77234bde02e556ef7a6cc04f": "2026-12-14",
+    "5680aa48ed001966c9bbeed0": "2026-12-14",
+    "f1c5f3f8d42e7cee8e767c5a": "2026-12-14",
+    "6d52b6e96d3d2fe0760375da": "2026-12-14",
+    "6978c3a9fe60f14a90143a24": "2026-12-14",
+    "ee6d67ce46bc930910099334": "2026-12-14",
+    "9a19d22902c7e38a6dee7af8": "2026-12-14",
+    "165228e79f779f9570916d1a": "2026-12-14",
+    "49b812211da54e1e8df803b7": "2026-12-14",
+    "9ae7e4c715e72a93a6a03b9b": "2026-12-14",
+    "28850b6ea96aa802c4686da1": "2026-12-14",
+    "6465dc8063142a25a198300e": "2026-12-14",
+    "0b7a971f28b0d6f6ef366300": "2026-12-14",
+    "06a4d3442faee1931b9efc24": "2026-12-14",
+    "b8c1c02f7f169d0a94ac5fdb": "2026-12-14",
+    "c1d93f0bddd534bb1252fa07": "2026-12-14",
+    "5d382177199264d654bd676b": "2026-12-14",
+    "ce3b5f60303796fa3d76c248": "2026-12-14",
+    "9fefc4ef930196acd15b2c98": "2026-12-14",
+    "30e6fbdee3d7fefe11e87670": "2026-12-14",
+    "1345239bc92af145804da50a": "2026-12-14",
+    "25443b8966c4d821746453dc": "2026-12-14",
+    "1f1e856c52c39d1892317eed": "2026-12-14",
+    "adf1d230e14426e25795e08a": "2026-12-14",
+    "4385c86c3dcbf25c16040bd7": "2026-12-14",
+    "28b8770476696f05f0a4b602": "2026-12-14",
+    "292ed8620135379953d17e63": "2026-12-14",
+    "cb9d256623bfe88cdcce0d62": "2026-12-14",
+    "a3a61e3051d9ceda73169689": "2026-12-14"
   },
   "episodios": [
     {
@@ -528,6 +608,74 @@
           "titulo": "ANS divulga dados econômico-financeiros do 3° trimestre de 2026 — Agência Nacional de Saúde Suplementar - Governo Federal",
           "fonte": "Google News — ANS (Saúde Suplementar Nacional)",
           "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQZm0yVm9XUmFLVjZscFEtMzlMMkJST3B6NE9XdDdsc3RtVWgtemlVYzNfZXl0UWdGZFoyWHNVemx4OUJnVlRDRHJPSi1Nd0VZejJjQmFqM29zNFI3WkxTUGJBak91T3YxUVMybWtCbEx0NWh6LWw3OXFXYmtMa1dSREV6WnJTX29OVGp4TzVyX1hnSlhZOUtZTW5TWHBWaFNXYm0wb0tiWmtTZHV4OWZvaUlMNHM4eng5TlE0Z3dRSVQyVnUyaGlxdg?oc=5"
+        }
+      ]
+    },
+    {
+      "data_iso": "2026-12-14",
+      "data_br": "14/12/2026",
+      "pub_rfc2822": "Mon, 14 Dec 2026 07:44:32 -0300",
+      "titulo": "Radar Saúde RN–PB (14/12/2026): Cibersegurança na Unimed Natal e vigilância na PB",
+      "resumo_executivo": "A Unimed Natal encerra o exercício celebrando a liderança no resultado operacional regional e o anúncio de pró-rata zero para 2027, ao mesmo tempo em que gerencia uma notificação a clientes sobre incidente cibernético com risco de vazamento de dados. Na Paraíba, o Hospital Napoleão Laureano amplia recursos de tecnologia da informação com apoio federal, enquanto a alta complexidade estadual consolida o oitavo transplante de coração de 2026 no Hospital Metropolitano. No front epidemiológico, a Secretaria de Saúde paraibana emite alerta após atingir 8,6 mil casos de arboviroses e 16 óbitos por dengue.",
+      "topicos_cobertos": [
+        "Resultado operacional e incidente de segurança cibernética na Unimed Natal",
+        "Prêmio de gestão de pessoas para a Unimed João Pessoa",
+        "Modernização tecnológica e inclusão digital no Hospital Napoleão Laureano",
+        "Oitavo transplante cardíaco na Paraíba e gargalos na lista de espera",
+        "Alerta epidemiológico da SES Paraíba com 16 mortes por dengue em 2026"
+      ],
+      "arquivo_audio": "episodios/radar-saude-2026-12-14.mp3",
+      "duracao_seg": 223,
+      "fontes_utilizadas": [
+        {
+          "titulo": "Unimed Natal tem o melhor resultado operacional entre Unimeds do Nordeste e zera pró-rata em 2027 - Agora RN",
+          "fonte": "Google News — Saúde Privada e Hospitais RN",
+          "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1RcDJ2X2hseUkzX0ZGQi01cnMtcl9ob0hJTENHcFVFTW43TTBFZnZuZnZVNFZrOVpZamI2aVlzbTZ0aVZ6bzhQUDB1M3RyTWhuTmxmTlo1UGZscWRUOGM4blhua3ZTdGw1cXYzTnJRQ19iZFZJM3dOV3R4N3MxUQ?oc=5"
+        },
+        {
+          "titulo": "SAÚDE Unimed Natal lidera resultado operacional entre Unimeds do Nordeste e anuncia pró-rata zero a partir de janeiro de 2027 - NOVO Notícias",
+          "fonte": "Google News — Saúde Privada e Hospitais RN",
+          "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPdDlmUWRoYVNnWVRMYlF1SjZIeEh2LUkwRkVZQkRLSEVpNUFLWHhBS1VPSGZRdG1kYkJrWDdxZWJJelNVWEVfVmo1eHUxLXkzcGx5YVB5elZFcW9fY19jRGVmem5GcFdTNlR5VkNhNWNkdE82eHFHbHlWZHdzYjNMTEV1VGFKS0Jtb0pRVUhBN2k4ekNDcHlYVTJENnpveV9Wblg1MmswSVVTWEVfNTBqeW02U3QzV3p4MTVqck9rampuSkFXX0dTemMtRjBRSWhCd0ZTR2NSZHN3cUpnN2lfZVlR?oc=5"
+        },
+        {
+          "titulo": "Unimed Natal dispara e-mails para avisar os clientes de que dados pessoais podem ter sido acessados por hackers - Grande Ponto",
+          "fonte": "Google News — Saúde Privada e Hospitais RN",
+          "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPenpCcThpb1VjOWVXR0gzdzRITFYzRmtLQ3dmQ2hQcWtVRGhwSDFxNGZfQ2dJdGJvSjFuemVNTnhta2tQUGUwQm9HWUltQ2V4Nkl1ZV9nLXhjS25ad1hGTXRaOVhCLVM2cU9qS2xlOXBLR0hJSGFXWDFRdm5zVjRYbEpHWEpEX1k2R0NRQXZJaXhSOERldm5EWWxwOUJmRmNYVE1XVnJndG04WUpFdnZNUlFSTzZKOXRPT1N5V0p2dUk1X0tGMlFZUlRoSzJyZ2V2a0pyS1diQ3ZvbXdHS0Fj?oc=5"
+        },
+        {
+          "titulo": "Ministro das Comunicações cumpre agenda em João Pessoa e entrega computadores ao Hospital Laureano - Repórter PB",
+          "fonte": "Google News — Saúde Privada e Hospitais PB",
+          "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxPeUt6RUNxaWV4YnZwQW5nQlV0UHBPa3UybFVpSDhNdEFDb016QnM2eXJXMGg3WWs5emN2Nk5IcWxaa0J2eTBVTWJsSXpwMER5YjlycnZLOEVMWWs3V0h2aE05bVQwb1VWRGNZRlJRSUc0RWJWbFEtZThUazFiRFVZLWlUaWh0T0FXb1RfS0NRc3F1c3NjeElvZDVISWQwLWlwRmctV0NuQkxRU2Y4cGhLblRRWE1PSmFfTE04MGFmUjZkeDhhcTY2TklDUm5fWnFlcVZENTJNeHRSd2I1SUtzUkRWSVE0NzVsdVZORFJZWXFNeFNCWW1pcHdiMA?oc=5"
+        },
+        {
+          "titulo": "Ministro das Comunicações entrega computadores e inaugura laboratório de informática no Hospital Napoleão Laureano nesta segunda - Portal Ponto PB",
+          "fonte": "Google News — Saúde Privada e Hospitais PB",
+          "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOX1d3TmZsS0FnUDM3V25XdHZTRnB5cnExVnZWWUk4Z0hzby1xRDBYZi02aUZiekRObHpiY0dQdVp5a3VHQzZYYmQyX0UzNnNIdnFrbkJWVkpLNDNyUWRaZ0JTQTd1RnRpVG1IQm1GWDBiNTIyc3FiRHBaQjhJc2dfUGZSb2FIcTlKVW9hLWZDOUZDNGp2OUs1T0o4dkY5UE1KOGJ2RFI1eE1EVmRua3NNem9NTnFwUHljUTNFRVlBRWpzVWNxbDBDSnUtU05XS3RlUlRvU181T1VObXdlUV91Q1I3VXYwX0hNUl8zLXlLQ09rY19wUURTS0l1ZlJMR3gtaEhJSV95Y2EtNnV4UVdYNzBFLVFVQQ?oc=5"
+        },
+        {
+          "titulo": "Unimed JP conquista bicampeonato em uma das mais importantes premiações da área de gestão de pessoas no país - Paraíba dia a dia",
+          "fonte": "Google News — Saúde Privada e Hospitais PB",
+          "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxObkRCMW45NEk5Z3pSNGlWOFE3ZFVQNEQ1R2J3dThwRUI2cTFrXzhSMTltaHlGWGsyUm8zSjM4anJZUXBBbDZsbzd5M1UyUldjWWxZd3E2WDBIUHEtZ05MTFc2UXFEbnU2UVJxU3pETktjOTM5TndmZlF3MTYxR3RjNEMtUTRoZmxEX1RLZUM4TS1oOERBbldTM0UtSXVjZ3NFc0JZNm53dUVLVXkwQzBrdDlPQldTeUtlRDBYaDdzdW93cXAwRVY4RnA2MnVKN01KRXlidmx3?oc=5"
+        },
+        {
+          "titulo": "Hospital Metropolitano realiza quarto transplante cardíaco de 2026 em paciente de 52 anos - Poder Paraíba",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOZnFUTkVzVlhwbEh2VHVrRTFpaXJDZUhDZ1FGQlVGeWpEQmhINS1Mc2xxSE93cGotVEdUOFhoZmpJT1dtZ3RiNmFvSmdkbEtVWktKVXNuYW95ZFRuelZqMWZROHNMWDMxSzBPNUJRX0RsdkVEWWNsVkhpN21vanE3VEFwaTBHcldTWFlWTzZrc2o2a0VtbTlvd3FiUzRjdDFPOGtnYXNTenJFZjZKVDVhb3ZkeW1TakVyakE?oc=5"
+        },
+        {
+          "titulo": "Mulher de 52 anos recebe novo coração e Paraíba chega ao oitavo transplante cardíaco de 2026 - Repórter PB",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPc0hZNnp2RjB3Z3FmdkdvZjAzdS0xQl9ZY2s1bXhTSi05Zjd3RkpsRFhyT0tYSm84Q01Fa200WmFjRzNidVJRaXF1MGp6RW1uZ0E0eS10dmpUSkpPSVlOVkJ5N29ZOVVqbWRqS1o2REhud0w5d3JCRVhOV1pRdlZ3d2xHbjhDa1YwNV9aMERqY2Q3b1NhamhnU2ZwTDRKbDN5c2g3d19YVmFlSkF1Tl9iOTBlQ0pjbTQ3TnhhT2ZDQ1lrOXJlQnJQSzAxNVh1NzVWU3hWdll2cjRUb0Q5V0xtN25WRlcxV2pCdXY4cm00Nng?oc=5"
+        },
+        {
+          "titulo": "Boletim da SES-PB aponta 8.608 casos prováveis de arboviroses e 16 óbitos por dengue na Paraíba em 2026 - WSCOM",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxPTWNIb2lzcjJhdjBIMXhxY3lXd0pvQ255dzlQdTZyQ1NGYnZkVG0wWU1QMy1hQjl6TUl3XzRwVENTQmM1WUkzWDFhaS1ERld5d2gxU1NsMU1xLUNrVWdvMmEtMGpNbzBXbWpESUFSUnpRQ2FUMEVGNmV2QzZaM29OZ2dyQkFySGRKUUxtdmVNbDBYemhzX1lRTHZlYjMxRXdrbS1hU3RmdlpSOG1kU1JzbUFoalJkbDNvcU8tdEZaTGh1NkZfU1hTYjJ4dy1ibmpQSjVfdzFWaEw3UF91RFp1U2NDaE5ucFVJVHVuZXU4WHRYdTZS?oc=5"
+        },
+        {
+          "titulo": "Paraíba tem 834 pessoas à espera de transplante e enfrenta desafio de ampliar doações - 83 Agora",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNN1ZMdy1fX0U5bDl1T1VvbXZTYzdIQzd0VjRWcHJjdEdrZWxDM01WbHh1VXAyWlYyRUFHZDM5S0FydjFwQzg0RDRQZUlWMVBfRlRZTFdHSC1URWZxVnZqcjRIdGdfeWhEcklTZzFQdDZ4Z2I1VUQzREVmNHhIR3JsODg1cS0tM0ozZkdJZzB5TERyakF5WFdJSWNfLWFhUDNtWHQ4MElCVzFtQXp2TFE?oc=5"
         }
       ]
     }
