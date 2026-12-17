@@ -1,5 +1,5 @@
 {
-  "ultima_execucao": "2026-12-16T06:40:34.195332-03:00",
+  "ultima_execucao": "2026-12-17T06:35:31.575152-03:00",
   "urls_vistas": {
     "eb2506d4037fde442eec2b01": "2026-11-29",
     "e2ed614064f36c4ee569a597": "2026-11-29",
@@ -503,7 +503,75 @@
     "e40b3b191c55b49bcb7a850c": "2026-12-16",
     "5cc7bac0c0f3b8fc9bab6d75": "2026-12-16",
     "7d83fd86e3103250f82e670d": "2026-12-16",
-    "8afb63800243ac8cb86d531e": "2026-12-16"
+    "8afb63800243ac8cb86d531e": "2026-12-16",
+    "ea4cc1f73dd5f2b4b6ebdd18": "2026-12-17",
+    "c5129fb0486798ad8dd7ff01": "2026-12-17",
+    "acdca8b414bb9c71acb621e4": "2026-12-17",
+    "10e207c2b0b278ed2f0710a5": "2026-12-17",
+    "cc818fcefe7f0055f72fe1e9": "2026-12-17",
+    "41709421ca5fe4d08450f30d": "2026-12-17",
+    "12e134efab3ff493ae329d20": "2026-12-17",
+    "8be3a8f6ca4f87abed282b6f": "2026-12-17",
+    "a31c141f3e4346f3cf4bb83c": "2026-12-17",
+    "e1d62e2f9ee74fcc255ed753": "2026-12-17",
+    "4677899f2831d0d6377d7cd9": "2026-12-17",
+    "33c1e79457cdc50fc7a89c04": "2026-12-17",
+    "d35daa43a66ebba8e4accdc3": "2026-12-17",
+    "fd83d96b1fb4de764ffcdb3e": "2026-12-17",
+    "822fec0111f229c43309e292": "2026-12-17",
+    "9efd41984734393f3d0afe08": "2026-12-17",
+    "2918f8a216e1494fe5f94a7c": "2026-12-17",
+    "108a96f5d716f292ee9c8ea8": "2026-12-17",
+    "3bcb9495dbe42a1868a853e8": "2026-12-17",
+    "c5a6726b289464c1212e1ae9": "2026-12-17",
+    "972d0320a0d35ac92284bd63": "2026-12-17",
+    "cda928b55f18522f6d7fb53f": "2026-12-17",
+    "c4833eaffb296f81f6368f84": "2026-12-17",
+    "300e01a29895f992b9d1887f": "2026-12-17",
+    "c8d84376cd93402ed4a45a32": "2026-12-17",
+    "5cdf6dc9ee16254725739eed": "2026-12-17",
+    "e9117b7ee4b520051197f4de": "2026-12-17",
+    "e2299faff6e6d1b5a98368d9": "2026-12-17",
+    "ea69e3ed7a2d4efd4c1ada94": "2026-12-17",
+    "8b5b98fbc96c158fb0b1af70": "2026-12-17",
+    "abe1deff54cf61032f69b5ec": "2026-12-17",
+    "0633d15ab711c33597349d1f": "2026-12-17",
+    "d9c61021443d6400ce30c9d7": "2026-12-17",
+    "86340c16a5ba88081f79b16c": "2026-12-17",
+    "746fbbd146c558d23eca7da7": "2026-12-17",
+    "e9f258f90fc5cea3423517f0": "2026-12-17",
+    "9bebc0de3b092f844ebaa263": "2026-12-17",
+    "589239e83dde12f504c13ce2": "2026-12-17",
+    "3eaa46a2adaaac8344180480": "2026-12-17",
+    "58b9e3708890fa54377c1c43": "2026-12-17",
+    "96df4e9ef59a656495e35ade": "2026-12-17",
+    "46713c1190971d04790ae010": "2026-12-17",
+    "61ae11d0ab80a20b6cae87d0": "2026-12-17",
+    "607ed40291462bf693493cd9": "2026-12-17",
+    "f95d752d27be17007e305caa": "2026-12-17",
+    "1d3c5a79685f2d7e8c2db3bd": "2026-12-17",
+    "88d8d67c5a280ef3b6ed6eed": "2026-12-17",
+    "6d3681f73d16ec9854d330ce": "2026-12-17",
+    "9af532b1abaa141515e05905": "2026-12-17",
+    "22f21880ea94dbd678e5ece5": "2026-12-17",
+    "dcfdfa153cd805e4f695f8c2": "2026-12-17",
+    "7c2c1843890943101b0db765": "2026-12-17",
+    "214efda61109e4f9324bcc26": "2026-12-17",
+    "d1415fe00b6befe3fea7c23a": "2026-12-17",
+    "45c0007d28ddec0944f9eaa6": "2026-12-17",
+    "291db5e1165fa9b0446e60b7": "2026-12-17",
+    "2ef0c85c9a3c556959b86d6d": "2026-12-17",
+    "2629680e79aa488e730e257d": "2026-12-17",
+    "01522aefc250bfe8f069c09e": "2026-12-17",
+    "a4069702c5b4d3b4e330008e": "2026-12-17",
+    "70ec41117e4aed6749296571": "2026-12-17",
+    "ac68054847ab442fa9e6132b": "2026-12-17",
+    "a5b22cfb4758872fb9079819": "2026-12-17",
+    "70ecb3bce14805004524ecc1": "2026-12-17",
+    "11a0e44dc5253d409508e2c3": "2026-12-17",
+    "afab3e676c11b1f7cedb6bf7": "2026-12-17",
+    "ce3525e73f74e5637a35c771": "2026-12-17",
+    "0ede42afb40ccd0ececd07f3": "2026-12-17"
   },
   "episodios": [
     {
@@ -1000,6 +1068,85 @@
           "titulo": "Médicos do RN relatam até sete meses sem receber e cobram solução da Prefeitura de Natal - Tribuna do Norte",
           "fonte": "Google News — Portais Locais RN e PB (Saúde)",
           "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNM3EtTWZmMndNWlhCZlhUd0dkTVFMWW1oa3ctU1dBNEd3bUNTZEhKX202bHVWYlF6QThIdy1LRjZQa0JReGl4WmczY28wYmwwOXdCVllwSVpCVGpxTGh0SF9FTGh0ellGcmJNSzctNG9ybHp2cjFOcHZVNkZYZDl3WVBUcFlqQ1lqa3dsWmEwdU5VY3ZPakJaS24yVlhnLUZ5Q3AtX01jS0ZTcnpKbjJhQ0s2VUxzRVYzVDJYRlpuNnp2Y2E3ZFdEeG5MLW9UOGs0ajVkd2R3?oc=5"
+        }
+      ]
+    },
+    {
+      "data_iso": "2026-12-17",
+      "data_br": "17/12/2026",
+      "pub_rfc2822": "Thu, 17 Dec 2026 06:35:31 -0300",
+      "titulo": "Radar Saúde RN–PB (17/12/2026): Inovação na Liga, crise na Unicat e vacinas",
+      "resumo_executivo": "A Liga Contra o Câncer e a Funpec lançam a plataforma OncoFarol no Rio Grande do Norte, inovando na vigilância oncológica por geolocalização. No SUS potiguar, a falta de somatropina na Unicat afeta tratamentos pediátricos e o TRF-5 proíbe filmagens de fiscalização em unidades de saúde. No front epidemiológico, os estados enfrentam o atraso de vacinas federais contra mpox e a Paraíba reforça imunização para a Covid-19, enquanto atinge quarenta e sete captações de órgãos em 2026.",
+      "topicos_cobertos": [
+        "Lançamento da plataforma OncoFarol pela Liga Contra o Câncer e Funpec no RN",
+        "Desabastecimento de somatropina na Unicat e risco de judicialização na Sesap",
+        "Atraso nacional de vacinas contra Mpox e cobrança institucional no RN",
+        "Alerta da SES Paraíba e intensificação vacinal de Covid-19 nos municípios",
+        "Balanço de quarenta e sete doações de órgãos na Paraíba e articulação em Brasília",
+        "Decisão do TRF-5 sobre gravações em unidades de saúde e atualizações da ANS"
+      ],
+      "arquivo_audio": "episodios/radar-saude-2026-12-17.mp3",
+      "duracao_seg": 235,
+      "fontes_utilizadas": [
+        {
+          "titulo": "Intensificação de vacinação contra a Covid-19 é recomendada pela Secretaria de Saúde na Paraíba - G1",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPa1R6WDl3RG15UmVPQ25RX0dVUUxMLTdld0tzSmUtZUdsdzB2SFhMQVJQTk5CLUp5SGpCcUd6RThaNUhzVlFTOThSMW9kVXRXbGZZMUFXZ2V1ajNqbWdJRjZBaDBqMVlPVFk1ZHNwelVsUjBiZzdxYlJJT0diUTNBR3hYX05Mb2ROYWI4eTBxWlJZMGRHN1NxX2FBbzFfZUx2UGcwRXdkb3o3c3M2Nmk5T0ozRHNNeWJTT0pqTGpCbXVxS3ExNWt5bzJNR0pfOXVkaWJsQmstbUxrTnY2a3VuUnhVQ21TYm_SAfYBQVVfeXFMTlVDZzZXc2poSFNxdlRseWczME4tNUt0RF9NTTU0UFhLSEp1cHlvc1pjVEYzT0NYN0plYTVKWTk3ZFNPWHJoamw2RGZKRHlYSnNNNXYwWnNEMmkzNXFVODhaTk40OTV2WG1DUTFvUWQ4YkNTLTBEVWhTcEw0SnFPajJJb0ZTM1pfRk9CZV9aWFl0N2pabzJmSXRhOFlWZG05bEQtNVp2R3FMX2tEQ1dGeXFKaUZUSzRJWkxwUlV0NkVCXzBCUm9qVWZINVVURERPdkFQa2pRTExmeW5mMWtxWmlhUzl4ejkyb0FiYjFYMm1sZEZuSVh3?oc=5"
+        },
+        {
+          "titulo": "Natália Bonavides vai cobrar Ministério da Saúde e Sesap sobre vacinação contra mpox no RN - BNews RN",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxOT1JKSFJIQS16dWFZVG5wbG9fOXNIWmNHdTJpa1hobHlfY0VSOGYwU090UHZWSjBFa0xBSFNjQXBxdVh4VEZzaXhZem9EYlNwazFmb29IWnRFcVNraXFOSzBfcUxmdTd3YU9mejMySlRGV0t0aWxhbmhsUTJiM2tqOGpoVWwzYzRwal9XMnhtYk1lN2FLWVRnVDVqdGI0WEJvZF9POUFZczFmR0ZKeVVUYS1GTWl2cmVkZjRhLUp5WV9ZWGEyeUVhVDQ4V1FRR0F2MENr0gHYAUFVX3lxTE9pM0Zaemd2Q0VDSndIU2xSSzhJRFJHUVM0ZGppR3hIcC1FWHhXeDhkQzdqSHBnNW5hQ3pFc196T0t0anJWMldzZUZfTkVWVXdvWWpTT09VLVZaaGRXT1plZ0t2c1VOTzIxb0o1Nmt5bVhUdXB4bDNXbk1Ka2lKdFZ6aW5Ya0NPdFl4d1dQMmtFWmFjeDdNN2RpRGs2NzdMVVVvcG13Ti1ubERiTFNKTVBDRkpLcDYwR3lfOGNsT1FUZmFpemdxUHV2STFDMk91cTdkcEJzb1JjZw?oc=5"
+        },
+        {
+          "titulo": "Saúde reforça vacinação contra a Covid-19 nos 223 municípios da Paraíba diante das festas de fim de ano - Repórter PB",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNTGNVbmlMR2w4NlFiWm9OM09RQWROVVB2Q0o0SnVVMWJrclZscll5RDlEN3V2TC1VM0FSd08yTml3TFNoaE5ZdzdfQjB6cGh6ZURobmotbVcySHB6T0NlZ0RISVR5TFpqSksyM3ctUFcyS0VyaTloQzlMRjV1S21qQThYYXl3YkUxQ0ZtVTJUSnM0dkVaZUg2Q3RtWVpJR0hMYlJMWDhQU2prVDJ2NVdqYkJuRnRwODNSR3dJVEExNXZfd3hwN0JPeHlkQTh4NjM1LXpwemNyOHNQZXNJdVlPUzNUTy1iZ1J0Zm95S1kyS05aT2c4SzdGbjZlSFJmSG8?oc=5"
+        },
+        {
+          "titulo": "Central de Transplantes realiza 47 doações de órgãos e tecidos em 2026 - Paraíba dia a dia",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUC1DRVhJbHd6bExMWXdPVnlySUt3azZNRjJQcTBzWFYxODJVUFpjQ0U4ejNzWTU1emlINFFSMXVlUnY1bmJqT2xycEtHekdwRDlGV2ttWVRkZmZ2akl4eDZFazZNSldWQlBFbDlTM3gwRE1OX2lBX0lxTGFSdGx2OEVCQU1KSUFTNmIzVFZsVWM0ZG5NUzZjOGpubE5XRXZnZV9N?oc=5"
+        },
+        {
+          "titulo": "Falta de somatropina na Unicat ameaça tratamento de crianças - Tribuna do Norte",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYTl5N2NJMmJlSGVTR29WTnZFdE1qdkFJa3BXS1FBdnFjSVhsbUdrcnZMc2ZPMVh6MUxLeWJjXzQwMTloOXJhdkwzRGU4dXFMbnI1VVk2Zi04THRYX0JDVzl4eXRVS2lZdmtfUFIxUzRZeVVtX1F6RVdfX3dPbVNsWHliWGZfUUVBd2JtelFwXzhiYmE3NER3R1d3cUhndWN1eG5XWVpFMGhWTkhqdy1EWg?oc=5"
+        },
+        {
+          "titulo": "Liga e Funpec lançam a OncoFarol: plataforma de mapeamento do câncer por geolocalização - Tribuna do Norte",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOZ1R2NDN5QVlyNldQdFNOc3otbGpYam5ZSTBlRlp4V3VkbElIOWt0M3k2LVZDNzlpcDZHNGdidGlWbVJuSDJzeW1BcFNSUGVjWGtXOGpTclp5cmVhWE81RzVTV2ZsRGlrV3hrMld5VzVtYU1oMVo0RVVacUpyTm9QdUwyLXdVNWJkUGVSN0o3dng4bDZURXhzZHZVbEVlRm5Ea2VMclpCMWNjMWQ4Z2JaNXl4Q0VSSnNsUTM4eUNoa3NkMlQ2NC1KcVFrd2dlY09KYTJvag?oc=5"
+        },
+        {
+          "titulo": "Lucas Ribeiro se reúne com Ministro da Saúde, Hugo Motta e Aguinaldo Ribeiro para garantir recursos - ClickPB",
+          "fonte": "Google News — Portais Locais RN e PB (Saúde)",
+          "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9RWE9uQ1J2ZFR0d1h0SVd2SkdHSlJPaTJNZjE2U1lEQUV3SGFDRzIzQzhsMGlVRjVsd3VXcWEtYlEwcFRpUVlkTWhWcjFXenlYaml2UERnRW1hekg0MjZrUktFU19uaUZGeFJERVlkSS1aa2xDdnRn?oc=5"
+        },
+        {
+          "titulo": "Matheus Faustino é proibido pelo TRF5 de filmar unidades de saúde - Agora RN",
+          "fonte": "Google News — Portais Locais RN e PB (Saúde)",
+          "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPb0stSERTWGlWNWx0dzl3Mzk5amVXSVY5bmkyN3NhZS0tVkEzVzVkVXVkZUJRX2hQQ29FaEtiV2hjb2MyemZTWWtuWklZWlZ2WG9iZGZ1aEJBQ1ItQXg2RkNxSXhXS3d5RWE4M20yRjhwbmRhMFZBeWRNWmJmdmZxUQ?oc=5"
+        },
+        {
+          "titulo": "TRF5 proíbe Matheus Faustino de filmar fiscalizações em unidades de saúde - Tribuna do Norte",
+          "fonte": "Google News — Portais Locais RN e PB (Saúde)",
+          "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPcEZ2R2hPSjExUUN6cjhDQ2diWWsxSndzcTFsTUpCWkVQOFBLcTZaOGJYVzlOd2tmeUJQXzNSRjM2QTM2VHd6M2Rka0VhY1RNeXZ0LVFsTHpjalNKZVJlY3hyYjh1QmN6TzNqZ0pXRHlmd3BmUjA5OUFXUW05MTl5WmNXNWQzckxVR2ZoN0RQRVlDQzBEOWg2NHlHQWVVV2FBTGJMa2dYbHBzVjh4Qzg5NmJBa3lZM1pyZ05hWVFNQkhwTFU?oc=5"
+        },
+        {
+          "titulo": "VACINA MPBOX: lote de 25 mil doses não chegou aos estados em meio à alta de casos no país e Ministério da saúde não informou prazo - Blog do BG",
+          "fonte": "Google News — Portais Locais RN e PB (Saúde)",
+          "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPZ2QxRmJTUTRfV05rajAxVWV4SF82WnZwMzJDOGd0Y0hBY24tdmJOSldCTkdNWTRkRjlYZ0RhMjVfUng0aVpQZ0JRRXZHZFFWOHhRY0VlZy1oeFZHOXlfcUZod0NUMy1rckJiWFh1S1J4VzNmWVVJOHpyZGpQTDJGQjR1c0FOeEhWU2MxajlCRlpnY2YxXy1NaVM1d2ZUNmlycHhHM2J6N2F1VXBkVWpYMzZyOFFMRVU5dEdWNktsbmZydVV3Vm96eGthN0kxZ0oxOW55Rk5mM2tJQnlQS3FHbWwtbkpEQXlUdnk3SzR5RQ?oc=5"
+        },
+        {
+          "titulo": "ANS convoca operadoras de planos de saúde, administradoras de benefícios e prestadores de serviços em saúde para avaliar serviços da Agência - Governo Federal",
+          "fonte": "Google News — ANS (Saúde Suplementar Nacional)",
+          "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQRVNtSlUwMkE3WENZUkZPanBhVlotNjN1OVpxOWpjRk9USGdkWFhjSzZ4d3RaZUxqbnMtOVBuWDNjcDJ3ekVIRzQ4aXpPbzc5RlZaZmFKM2RGS0JGaU1KaXVJN3JZTEhxc0tuWHdHNXZaZVJwdk1mazVoRmhlUmtReHlGdks1UHU5QlRBMWJCeG93N18yVXVEYlQ3ZnVKdk9NM1hQRGdkZEhNVVNYZmJ5cTU1MkxaOWpIdTJCZVJaanhpRHR1azYtaXVYcHlueWQ4cG5fbFBpRW0yaU5BS25HYjVsQjQ1a2Q1cHJxUThWamJ2d0dWQjlqelNGZEMwd1V6ci00NGZGWE1za3Bhcm1pb3M2Z1RTX180UzY0bGQ1d2V0QQ?oc=5"
+        },
+        {
+          "titulo": "Publicado em 16/12/2026 PARECER TÉCNICO Nº 19/GCITS/GGRAS/DIPRO/2026 COBERTURA: MAMA E SISTEMA LINFÁTICO (MASTECTOMIA/MASTOPL - www.gov.br",
+          "fonte": "Google News — ANS (Saúde Suplementar Nacional)",
+          "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQM1BITVAxRmdGZGRWaE9mNUJOb1g4LTduSVhTejRLYXNkUHlOakI4SGp2QXVwZ1RTcDl6OTl0Ym14dS03bERHdTIta3huRUM3MTdBR3lzNDNwdlVJZUVYeC1zdV9TUjRVa0hKYmwtcHY4cXBSUVljZWh4cTgxR1ZnWVdHbFhKOTBHYnNoSUlRYXBWNDlCSWJRZXAwSzcwSE50VTdweWw4Vng4emgtNTBBTGhuODhvVGlQLUcwdVh1ZENxVjQwa19aLWZNVkc4WTBYY0NPc3psYUlGdnU5dWdVanFkSENRYVM5NTJScHdKYzFnWF91NjlBclJPNXg4dGJVUm1MczFuV2tQY2RpMmRGVkZiMElNN2MwZzVTbUxaMWFoZjg?oc=5"
         }
       ]
     }
