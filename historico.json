@@ -1,54 +1,6 @@
 {
-  "ultima_execucao": "2026-12-18T06:34:32.350881-03:00",
+  "ultima_execucao": "2026-12-21T06:45:37.678770-03:00",
   "urls_vistas": {
-    "eb2506d4037fde442eec2b01": "2026-11-29",
-    "e2ed614064f36c4ee569a597": "2026-11-29",
-    "ae5acafed8c9fefabc4cab01": "2026-11-29",
-    "8a5a166848f90c42e81bfe75": "2026-11-29",
-    "2cee523411253b238ad8fd17": "2026-11-29",
-    "77f7c681877f23be7f1a49f1": "2026-11-29",
-    "e8ebf9b66bb9e75b55436f3e": "2026-11-29",
-    "3f8da1629fd1c86d5c8ded23": "2026-11-29",
-    "e6115d681498c3746b2c5080": "2026-11-29",
-    "b0595e9a4e030df74800c96b": "2026-11-29",
-    "8b14a556224ac5d99711a289": "2026-11-29",
-    "27d3c6d4d7dfe66a392b40e9": "2026-11-29",
-    "50caca0d096522cdf58cc60c": "2026-11-29",
-    "a9125dd1f2f1905a4a6c3e64": "2026-11-29",
-    "0ec5c36a67f3fc1606c936a8": "2026-11-29",
-    "b330499e7666759bbe389cdd": "2026-11-29",
-    "707741cd0bd05969217e4f1a": "2026-11-29",
-    "a870da864ef7a58f436616e6": "2026-11-29",
-    "79695fd9f8712899673ededd": "2026-11-29",
-    "f28d791c004ad7fc74d9fcb6": "2026-11-29",
-    "cb7ffa1da40b7e226c4d1a0a": "2026-11-29",
-    "b930e783bec14f449577dfd0": "2026-11-29",
-    "a64023f6cf4f93a6b2a855da": "2026-11-29",
-    "1400abb6a5abb292ebfaee21": "2026-11-29",
-    "68e0b66aac91459c14b3d756": "2026-11-29",
-    "66354853846a71396a8fec1c": "2026-11-29",
-    "d0c7d7d9851669c4ea01f6d2": "2026-11-29",
-    "e1cd346c8b85e20b080ef40c": "2026-11-29",
-    "33dbcd013514a4451fe883ca": "2026-11-29",
-    "d2413cb24679998d2d620679": "2026-11-29",
-    "eb6c771b347abe45e7ef0fe2": "2026-11-29",
-    "ac68431575d568e1f529ce65": "2026-11-29",
-    "5f0e76eb811e5c5cbe45f64c": "2026-11-29",
-    "fe0057fa1c62457da4c03dc2": "2026-11-29",
-    "faa4e35f23c42ef1698366c4": "2026-11-29",
-    "35d93b5e62c1833a3d9cc069": "2026-11-29",
-    "2e5323f6501ee039868824b9": "2026-11-29",
-    "8c9fcd1df4083a64d55d1563": "2026-11-29",
-    "b3a7e2c250a21304e7f47b54": "2026-11-29",
-    "568af87d64b717aab98d9538": "2026-11-29",
-    "a716681c891f91135db99bc5": "2026-11-29",
-    "340281e3e1af920c5f5a2b37": "2026-11-29",
-    "6a120837420ead8563c39ef2": "2026-11-29",
-    "fcc41116f44743af1bd26bba": "2026-11-29",
-    "9b3ef8cd9ab7439a7b4a17f2": "2026-11-29",
-    "4ff774e353fb4724795a01a5": "2026-11-29",
-    "e1559200ea662bdc330ffc48": "2026-11-29",
-    "6720a6d5718d0f5d2304c579": "2026-11-29",
     "b1e42661b982a0bf7d0212a0": "2026-12-04",
     "5d212797716ee5ac557344f1": "2026-12-04",
     "e8e361667c1dc33e7d879814": "2026-12-04",
@@ -633,7 +585,87 @@
     "834c76a47e06afb5a7b29073": "2026-12-18",
     "e8c64502dfc6b77239d0d225": "2026-12-18",
     "a6e177f48a87e708808773c0": "2026-12-18",
-    "763cd2f7d5f8e72833fa1878": "2026-12-18"
+    "763cd2f7d5f8e72833fa1878": "2026-12-18",
+    "eb74d8ee0f509c32f8f8af1d": "2026-12-21",
+    "a22488b27aec42f0bf173479": "2026-12-21",
+    "db98a10d51cbd2b487029725": "2026-12-21",
+    "d09e3a974cc69fbb74d9541a": "2026-12-21",
+    "6d57949067adc6d41473d8f8": "2026-12-21",
+    "cf18dc232cac593b15161ffc": "2026-12-21",
+    "e41693fb86974599710ec0dd": "2026-12-21",
+    "4b0ac22d32e60fb23a7e29df": "2026-12-21",
+    "0cf91173adc22b1d8b14bfd1": "2026-12-21",
+    "6cc3c8b6ba21525a06d01cb5": "2026-12-21",
+    "b33884184e20e9fcd1ae9f56": "2026-12-21",
+    "3a05fd21c3069e829454728b": "2026-12-21",
+    "53b56ecc9029327006323899": "2026-12-21",
+    "0d6ebb0c53d5dbb1b4519562": "2026-12-21",
+    "c684bbed4aa201f088fccd7b": "2026-12-21",
+    "989f763f3fac4ade77f3c31e": "2026-12-21",
+    "3d28911c146b5335ddae6466": "2026-12-21",
+    "889413a5a224318fb54aa9b1": "2026-12-21",
+    "0fa11b7db41b35f08ad1df43": "2026-12-21",
+    "9625b69d84bedac3ba0f8c99": "2026-12-21",
+    "3a98a7a69fbb944b4610142e": "2026-12-21",
+    "5f758281facc96c2f5953633": "2026-12-21",
+    "5b7477816e3354359b05cd5c": "2026-12-21",
+    "df0422bc98bea1aec5263740": "2026-12-21",
+    "22d03427489d2f0b1ba7c1fc": "2026-12-21",
+    "121d60aedcebda4009941c3e": "2026-12-21",
+    "50270c7541953751eaa156d3": "2026-12-21",
+    "caf348c0dd4b3597540eb9e3": "2026-12-21",
+    "66c78f23cc3414d894345a88": "2026-12-21",
+    "9b6d82755bf61dfe26ff2298": "2026-12-21",
+    "4cdf86d6caad10de8bf0de12": "2026-12-21",
+    "bb0308833fdd2c30a3343414": "2026-12-21",
+    "e533dbcd490e9f83bf95efa5": "2026-12-21",
+    "2ee8961fcc153344ef249e2e": "2026-12-21",
+    "5875b566d90ab68a08717e73": "2026-12-21",
+    "0776ea244aae1d8279ef675a": "2026-12-21",
+    "6c3db492b74bc893a0b4f26c": "2026-12-21",
+    "3cbcaec6b2b55a622150829d": "2026-12-21",
+    "1190bf6b88615d104bde8a2d": "2026-12-21",
+    "a6d6ae56740d819dbdec76c6": "2026-12-21",
+    "9c40639473f12cad192e99c2": "2026-12-21",
+    "10a73c4bec7a29a369eb8eec": "2026-12-21",
+    "73a652eb9a443f3987316231": "2026-12-21",
+    "48ff6096a063a76370eedbbf": "2026-12-21",
+    "9293ab0387dc00d73afa17a7": "2026-12-21",
+    "d771a9571586f9b72ef3100e": "2026-12-21",
+    "265adf09a43e75cb78517d10": "2026-12-21",
+    "ce0b52023c4eb294c8cd26f2": "2026-12-21",
+    "48a1affb859c26e76171eed8": "2026-12-21",
+    "1289707142200fb5eef18460": "2026-12-21",
+    "d3d65e8a657cddc5f83050a9": "2026-12-21",
+    "a77f1cacedd2a73f7a3c1966": "2026-12-21",
+    "f7d444326a08d909790789b3": "2026-12-21",
+    "c4740092a31f63dd6d737d61": "2026-12-21",
+    "81cca15cd1cd6673a51c7484": "2026-12-21",
+    "916ff0c915db5330c2ae914e": "2026-12-21",
+    "2ddab6d17b69f75e3fd38fdd": "2026-12-21",
+    "09f90f5e517503cc4f167558": "2026-12-21",
+    "54fada8efeab92a886f73ec8": "2026-12-21",
+    "f108b4086851805018bd7bbf": "2026-12-21",
+    "7a72a4793f9e0715a9c89c72": "2026-12-21",
+    "38bbcf6f9e1d57f09719c146": "2026-12-21",
+    "1f1e1dbd0ccac08f6e56788c": "2026-12-21",
+    "14456b3959cfc4610860c314": "2026-12-21",
+    "19d33e187bbf7d5390ec951f": "2026-12-21",
+    "7e559aee771de56c4b270f5f": "2026-12-21",
+    "f071b368bb8cc4e178258ab9": "2026-12-21",
+    "b57507e567b05b8abf167829": "2026-12-21",
+    "a772aecf98a1b68f8e4e7708": "2026-12-21",
+    "7af3b28bf605d0eaff2d89de": "2026-12-21",
+    "1fd188b07c20ae6f77154298": "2026-12-21",
+    "c74de864266fbccc57466205": "2026-12-21",
+    "b61556c2733c65a6567e0e6b": "2026-12-21",
+    "cd948a4907149b88b84f7323": "2026-12-21",
+    "0002098145128d56a62d4c61": "2026-12-21",
+    "fad5641ff922b5deeece5183": "2026-12-21",
+    "29d3a2fb13a67780dffe02a7": "2026-12-21",
+    "807fd282cda59b77557cf045": "2026-12-21",
+    "554d9cb4d9065114a478480b": "2026-12-21",
+    "d7691dc10ce3e56fd61bd82a": "2026-12-21"
   },
   "episodios": [
     {
@@ -1297,6 +1329,100 @@
           "titulo": "Ministério da Saúde vai implementar nova estrutura digital para qualificar a assistência farmacêutica em oncologia - Governo Federal",
           "fonte": "Google News — Ministério da Saúde (SUS e Alta Complexidade)",
           "link": "https://news.google.com/rss/articles/CBMiiAJBVV95cUxOeW5abHZkRWppRVZKbzk0dU9RWm1qWkFjc3ktMm9tdHhjTTJSVGNrQnBUM282T05hZlV3ZjNjcUpyVV9xeXE2V0k0SUp5bUI0Y1JQZ3l6ZlRkbHM4YnhtM2lFR0EyM29DNzhGUGlnNjdJTnNseG85N2RJMkw0VFg3d3pBOWJmejlId3RyRDZxY1dsQnhwZVJHdTRYcXhrTi1sR2thTWVDT3JrNkduNW1xRTkxejBjNXRReDVFbjFOMHROSFdidFdfbHZxemRTQ0o0S0hCNlpKeHhGVzV2a1hiM3JyREhKbzJjZWNQRklPcThFWDZfTFBqM192U2JUNzVreHBpS3FveFo?oc=5"
+        }
+      ]
+    },
+    {
+      "data_iso": "2026-12-21",
+      "data_br": "21/12/2026",
+      "pub_rfc2822": "Mon, 21 Dec 2026 06:45:37 -0300",
+      "titulo": "Radar Saúde RN–PB (21/12/2026): Licitações na Sesap, crise em UPAs e óleo na PB",
+      "resumo_executivo": "A Sesap-RN suspendeu a licitação de limpeza e maqueiros para readequar editais ao limite de 42 horas semanais. Em Natal, o Ministério Público recomendou a suspensão de corridas de rua após o bloqueio no acesso a uma UPA. No polo de Mossoró, cresce o debate sobre o impacto do custeio do SUS em novos hospitais privados. Na Paraíba, o desastre do óleo alcança oito municípios litorâneos sob investigação da Polícia Federal, e o estado atinge 83 casos confirmados de mpox com vacinação racionada.",
+      "topicos_cobertos": [
+        "Suspensão de licitação de limpeza e maqueiros pela Sesap-RN para adequação de jornada",
+        "Recomendação do MPRN para suspender corridas de rua em Natal após bloqueio de UPA",
+        "Debate sobre viabilidade e uso de recursos do SUS em hospitais privados em Mossoró",
+        "Linha de cuidado emocional em terapias especiais na Unimed João Pessoa",
+        "Ampliação da contaminação por óleo em oito cidades da PB e atuação da vigilância ambiental",
+        "Consolidação de 83 casos de mpox na Paraíba e restrição da imunização a três polos"
+      ],
+      "arquivo_audio": "episodios/radar-saude-2026-12-21.mp3",
+      "duracao_seg": 271,
+      "fontes_utilizadas": [
+        {
+          "titulo": "NAO DEIXE DE LER - Entenda como o uso de verbas de custeio do SUS para viabilizar a construção de hospitais privados pode comprometer o atendimento nos hospitais já existentes: o caso de Mossoró - O Potiguar",
+          "fonte": "Google News — Saúde Privada e Hospitais RN",
+          "link": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxQdl8tdlpPSzF0UzZqWUZrUGw5NHV6cl9zMDIxaGNwUThMXzFtZjJveGMtbWhUUHhqWU5JZndLNWM2NHNDbmd1N3JJcWdDSl9sYVlRSFpfR0YwMjZzR1dSTG4yVlpjbzdUbGpKbWVUdElfcUx2Vi1TanpUeVdsRFE0NWhqbVVOOEdvaXBWM2tfZ1hJblNHdlJITm1saGhIdlJYdm5GN25iNVJTdS15MFA3Y0N5WWxWMUcxcFNQNXQ0WlZ1bGd4c1ppT1lSSEszYnB0cEJVRjhwZmRGejRGeGdjZEFvaEgtZm5kWGV2a3FmVnVqci1YMVVqU256UEkwQ2ltQ0hYUXBzQlhoYXJ6OVlFN1N2a3ItMnA2Vm1rd2VlMWZVZzFPYkRjdnZTUVhCUzlFSlJxX181RGFkU1JHbTBJSHNn?oc=5"
+        },
+        {
+          "titulo": "Corrida bloqueia acesso a UPA em Natal e MP recomenda suspender os corres por 60 dias — Blog Ismael Sousa - Howl.link",
+          "fonte": "Google News — Saúde Privada e Hospitais RN",
+          "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE5BQWF4Mko2YTktNjZFbzNmQTd0T25jcGEyaWZ0SnIwakFHMHViMzAwWkRuWHIwRnRScm9n?oc=5"
+        },
+        {
+          "titulo": "Clínica de terapias especiais da Unimed João Pessoa utiliza contos para ajudar mães a ressignificar emoções - Paraíba dia a dia",
+          "fonte": "Google News — Saúde Privada e Hospitais PB",
+          "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQUGpIc3dxeF91SHdoTGJ1bUs5TlVSZ1R5bFdtMjNjT0RackZjNUE5SnBTTVFXMEk3LVlZcEFnRFBLUnNrU3B6cHR2Q1dlRVMzMGY1MmRWeExlN3hpOWp2dmZGV0RmOWRrb0NYUmRWNllaMUF2M29iNDFNLS0zcDdwR3FYOEtEUmd1cFVZY1hhZXVBc1BJOGpLT1lkWmFXblNqb1hScGxXbWdEWVgxOFlwMEFWMnNLaWF2Q3NFTXRTdlpyUmxqZ0xfeGRxQ0RsZXlvdUpfbw?oc=5"
+        },
+        {
+          "titulo": "Mpox: Veja quais são os sintomas e quem pode se vacinar na Paraíba - G1",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPeGhGclViR3kyWDFfZTI0bF9LY3V1U1REWGJib29oT3pWakd4dGlZNnJBRzNWbEhENWFadXRicnVrOTVWcjVaRHkwVWt5RkFPUTQ5Y0V6VWZvSHBBQXN6cUZuenViM3lIVjVWbHdyZ1FuSjB0cjR1bzVnV3pnNzZXTl9BUFFWTUQ5RmNScWxWSFg3LTJhNjdMVHd3dVRrV2lZeERLS184Wlp3NXpib1RBRHBPWG80SUFhOS0xSE10c9IBzgFBVV95cUxQZFI5Sy1PR2xJb25TZmFseVhMZnFfNGZ3X28xMG52STJ1TXRTQU5kaXp6Rkk3OGxnZGNfUVV4a0hvNDVtaW1mZjFsaHJfRjFnZVVYbmtILVk5TTZHbUZvRnp6OWR3V2Zyem4tMGh5ZWxySDlaVmJNOS1zYW9uYmViaW5mZnlUVTVsNWhCQUZKYURuQlJnZTdRSXFwUXJIMkxndmpRNUlIX0J6bUZHQWFKeW1kZmQwRWQ5dUdOUVFGYzIyaVNYdGF3Vi1LZFJVUQ?oc=5"
+        },
+        {
+          "titulo": "Mpox na Paraíba: sintomas, vacinação e onde se vacinar - Diário do Sertão",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNYU84b28zWUZyMmpHN0NfenMzdHV0em05M3ptWU5WTjFreWhNTjlOcE9TNjY3WmRXSjNaWFVjLTBiN3ZLeGN3NGRqT21XTzdDbkhNSHhNblNDMnBlbHlEWEFIQmVGYWpIUk80Rnhab0JLQ1dJM0UyX2lMdWhKSDRGbDJ0QXMxNXh4T2hkSTE3MHp2YUdxenJEb1RzM0pNOEh0RUd0RFMzelc0di04c2lNT1IxMA?oc=5"
+        },
+        {
+          "titulo": "Cerca de 5 toneladas de óleo já foram retiradas de praias de Pitimbu, no Litoral - Jornal da Paraíba",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNbS0yck15RTVJVk5oY3hPNkI1VTBpQ1FnSm1CNVEtSEN1em9MMXFWblRtSlZZVGZKUmdQVGRueEpFckVCWHNhbkN2SXAtWWFrSThqdnItSFQwUzNQbmhGTUlFN2d5VlFIVFBPcHA1dDdHTVdzMHBKeTIwZkJ0dno1M2p0d3lDeDByVEdFZF8wZVpjVlpvSUNfeDFpU0pBdTB5alJ1MDRNekpWVy1GNFJZUjRoZV9tM21GRTFIa1BUdk9XQdIBygFBVV95cUxOeDhVSUhBeG1GMmQ3R00yeTFEdmVjR3ZMN3hBeWh0UlEtM3I0MzVjSDBmaHRaTDBQR25aRWlUT0pVUmctUkJnMDh1ZzZ2T0Q3YlRvRmhyaXZoN1hPem5HUkZBMmdwdGYyYlRPbnptOVlvLTZnV3JnTTNCLUFhUFQ0NnR3ODJQVGhZQk9kSFd5REZRY05wZTJFWXloX2tlc0hnaG5qWGN6b1h0eVZ3X3VUb25pRmcwOXpUeDRpUmk1SU03eUpyMXZJV0dn?oc=5"
+        },
+        {
+          "titulo": "Estado suspende licitação de limpeza e maqueiros da Sesap para adequar edital às 42 horas - Agora RN",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQY2UzNEZRTVhlNnFQeFYxZ3lSRFB2UFdSUFpPRGtpU0NobUdhOUV3dnFnRnFPX1JOc0JjSy1rLTJHTUtITnFROGNHTjJ1Mkc2WEY0Y3R5SWJGaXJBVEFWRGJLTjVLQkZ2eXF6UnJPVEtqRUZEcVBHSG9KeUN2NUE2TFY3OFhIeXVy?oc=5"
+        },
+        {
+          "titulo": "PF investiga origem de óleo encontrado em praias da Paraíba - CBN Paraíba",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPZ2FRc28tZXJzTU1LM3c5dUVSZjkwUURIaXpkNENsMUhfR3d5MzdLc0FsUW1PUXNQbm52cUJfUjl6cFpMZTVUQzJWaXpJZjB4OG16LURKOHlNTVRadFFNQWJwUjBCYW0xNkhoYTdFcDdaWmhRUFNoVEdvd3BZRWxGRGdMU1dNZWIzU0V4MjM0aw?oc=5"
+        },
+        {
+          "titulo": "Governo federal aponta diminuição de resíduos de óleo no litoral paraibano - Repórter PB",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNdlZwd3FEdldpcFhWWnhlTDE4S2JKcTdBeXY4cThUbVBHV2wtX1dnLXRJSHFwUDdVN2lpeGdfUWZRcFVfckJpMWw0WVhVdUwxQjZNTnRYYlItNVpwX1RpbEx1TUx2MVczNGRsQ1MwRWVoTGluaVNPamhncksyVWt5WFlNd1VkeU9NWlUzMlR1Y29HZDFQMEZqMnlSQXFlVWkyUjFBZXBDX2xILUdKMUFsSEk2cWJ1UnJQUWQ5eXFvVTYtM1BiU0Yxd3VDVEdaMVFkaUZiV2ZqR2k?oc=5"
+        },
+        {
+          "titulo": "Sesap suspende licitação para contratação de serviços de limpeza e maqueiros nos hospitais do RN para adequar edital ao fim da escala 6×1 - Blog do BG",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPSkhzUU41b1NrTmlfbjA4cG4xbFphQXNXeExXaTJwZG50OFMyWC1mcE50d1pTYTM0b3FiVUFUcDlMOXBhN1czMTVVSXI0MVEyTkVCMnlSNzFTQ1lTQUxmVW9CUVQ2ZDFYVW5qYUlJNW1JZDJnMFhmbVVxQ3R1LU1SUkw2bUpQUWUwQ0dteVN1R0pXc1RyeEtnZGtVemZlNW9DLUZQR2lhc1ZZckhLanppOGZ5N1ZpV2VPaldMSmQ0blRZLUtQTFNRaklhT0IwYVlmVkozNDZDSTJ0eHlrUnktOGtWakJPUDdkM2gyN1JlcVNmd19QY2c0cy13?oc=5"
+        },
+        {
+          "titulo": "Manchas de óleo nas praias: problema atinge oito cidades da PB; entenda situação - G1",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOMGZQd1F3S1FWbTZDa3JZMFJsWF9MbDNfcUhjNWI0NGZ5TENXTkE2bEdzUl9nUktuS2dETnRNV05XdDBTdTZNTWdCZmFOa2l6aWxCZ3JYa0Y3RVNIV05jekNscDN5d01WanlYWlJvdEo4cXFsZDNfbE1YbmhvSi1mRWNuV2xFLWlMRjk0cnZQVW9xZFJ5NG9ZZmtUaktlQ1l6Sl9zNk9jcDAzZ192UjNLdFVGZ2xOem41bkhZWVNfMzRfeW1IOE9SSDJNR0U2Y21z0gHfAUFVX3lxTFB5ZWkxNTlxbUpDRHRHZi1JQnBQUUkyMW9XaVdXQ0JlQkNRVDd6VmxRRjMzS2hqZVBaX0I1bHk1Z0dXbEQyeHFTRlRycnNPemhieU5lVWhvby1BaVd2Z1AxUVl5T0dXQThuMWVoVDZ0YTV5TWo2b1JTZ3dsa3ZGU2NONVZTT1J0ems5NTNVdmFGMklsOEZRUEVmaHNYS3U3TDRlRE1IbEFFa3RySmNLLUFsVWVVX2c2emt2REN1RXdhRVpmOU9jbC13MWk2NmpfY2JKeXV3NWpOSVJkNHZ6NUU?oc=5"
+        },
+        {
+          "titulo": "Sesap suspende licitação para limpeza e maqueiros no RN após fim da escala 6×1 - BNews RN",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMFNnSlVVYTNmQnRGbGNXdGdXS1JXQzgzelRic09nNk43SzN3MnhFaUx0WEhmMjVUYnhPMmVUbXNGYnZxV19mVjNwYkp2Yk40LXdVTlRveWEwMjFibjZnbDUwUlZNdWZRbERuVkwxZjB2cTFZRUJaLTlJVWxKd3VTWmx6WmJMUmlvRWRqNW1KVnltbXhmRkxwNTAxaHp2aExsY0dMb2RnUHE5dUZVcThBUDd0N3RUQWdwblozTTJpeTFId9IBxwFBVV95cUxNQlFrdFc4cHI5MTZvSnRxWWVYN19hMUg3YnVyRVJYWE0xT21qMGJfTHVNbXljR0FvRHZfbU5UQWZtbDJOYUxxbnVFU040TExBaDBTUHRsRWJsZncyWFA4Z1o0ejAtQjhtVVA5UFZoa2J0MEE1dHRRMTRfVXd1MTFtMXZDWGRtdkF0anFHS1hQMTBRbFlweEp5MFVIUlZiZzhGTEVxOE5ZV085c1doazU5RnV6RDRzZFVrQmpTRmdZRUdTS2tIXzRV?oc=5"
+        },
+        {
+          "titulo": "Manchas de óleo atingem oito municípios no litoral da Paraíba - Portal Sertão da Paraíba",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNbGRDaUtpNTNaSzk2MXlNUk9wUlVwSTBDY3Y4a3hrU0I3dFdHV3RrU0xjNjZWb0ZnU184b2tKMGNXbXZUQmRiZ0FGcGdMR1RGX0VGeFFIdEgyd3hrV0xwb0VaMFEtajd5cmNsUWpXWTNfRVdwbGNuM1ZCcnlabEVfT3VVZ25hZmJOaG0tRkhvWklsdjhWMDhCTzYyNzdpRkJIS0JVbWlmbw?oc=5"
+        },
+        {
+          "titulo": "Marinha investiga origem de manchas de óleo no litoral da Paraíba - Jornal da Paraíba",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmJHY01ja1RYc2ZtbzdHTlR0MDZQY1Y2c1JrZnV3M2VtUFBRSDRUdTJoM1JZVVI2bHkyMHRyUkt4dUpFTnZFTUZLaE5abkxMcmd4MEx1OWdPSTFxekR4WHFGbEJ0amJrVXNodXNUQWcwMjVDeENrWVB2bW14R3JHV2Yyb0FwZWRJeG9GbVBoOWwwc1NQUUZUSFBIWXlQZDNKT3htZkhmeTFfZGJ4MDFN0gG3AUFVX3lxTE1CT1dERVZyd1JXb21KcE5GLTRLUks3VzRDd3ZtUDQ3T0tUVkhEaFY5bklrT0RpT2JoV216dkVrR1FVWFJPZlJDME01UHJ3MUo1c1ZyMFBCNWJNZnZ6VlB2Xy1wYlFkQ3pTN19UZ1VFekRxeTVfZ01sRVZiWXNLb3BpUUdlOW9Wd2ZlSGJKUHFtRVhfQUN2Z2NDZDdwZFBtN2JaNlBFcWNGazdLcjVVdzg4c1cyZ0hJcw?oc=5"
+        },
+        {
+          "titulo": "Paraíba registra 83 casos de Mpox; vacinação é destinada a grupos prioritários - 83 Agora",
+          "fonte": "Google News — SUS, Sesap e Alta Complexidade (RN e PB)",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNUEoxak9sWHdkZnF1Ri13bEtEa3N2X0hiZmpiZHFyd29YVFZIbTdPUUoyS2JlaXpZdHVnbDdtblRQNmIySFB1NXRoVTk1SHU0Tmh2OFhnTWw0UWR1cURtNGlZbWpkQkNYVVBRX3NaWF8tcno0YmlBMXVhT0JTNXJjbzlYa0N5WXBxMmFrWkJpMjl1UmdUcFFkSzV0VmVVRlIzbHA0?oc=5"
         }
       ]
     }
